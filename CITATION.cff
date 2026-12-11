@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this report, its data or its scripts, please cite the report as below."
+title: "An Open 1B-Active Translator for All 24 EU Languages, Tested on New EU Law, for Under 500 USD"
+type: software
+authors:
+  - family-names: Simon
+    given-names: Julien
+    affiliation: Solfird AI
+    orcid: "https://orcid.org/0009-0006-6966-4923"
+version: "1.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+repository-code: "https://github.com/solfird/eu-translator"
+doi: "10.5281/zenodo.25104046"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25104045"
+    description: "All versions of this report"
+keywords:
+  - machine translation
+  - EU languages
+  - Maltese
+  - Irish
+  - mixture of experts
+  - contamination-free evaluation
+  - preference optimization
+  - small language models
+preferred-citation:
+  type: report
+  title: "An Open 1B-Active Translator for All 24 EU Languages, Tested on New EU Law, for Under 500 USD"
+  authors:
+    - family-names: Simon
+      given-names: Julien
+      affiliation: Solfird AI
+  institution:
+    name: Solfird AI
+  number: "Solfird AI Technical Report 2026-06"
+  url: "https://github.com/solfird/eu-translator"
+  doi: "10.5281/zenodo.25104046"
+  year: 2026
+  month: 12

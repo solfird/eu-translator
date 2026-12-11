@@ -1,0 +1,1205 @@
+{
+  "gate_c": {
+    "GM": {
+      "items": 41179,
+      "note": "",
+      "pass": 0.7367104592146483,
+      "reference_pass": 1.0
+    },
+    "L2D2": {
+      "items": 41179,
+      "note": "",
+      "pass": 0.8942664950581607,
+      "reference_pass": 1.0
+    },
+    "QW": {
+      "items": 41179,
+      "note": "Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded",
+      "pass": 0.9512615653609849,
+      "reference_pass": 1.0
+    }
+  },
+  "leave_out": {
+    "applied": true,
+    "blocks": {
+      "B": 19,
+      "C": 14
+    },
+    "sha256": "2b695188b2a90c7da29f9ee7c4fb97a9d5de5bae5480895a3b9b5f8cfa9d7649"
+  },
+  "notes": [
+    "Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+  ],
+  "order": "Qwen3.8-27B and Gemma-4-26B-A4B were read first (entry 109); L2D2 after (entry 177, item 651)",
+  "paired": {
+    "GM:B": {
+      "acts": 314,
+      "directions": 23,
+      "l2d2": 72.51718889496419,
+      "lower": 6.3583375943875,
+      "model": 65.82801394125738,
+      "note": "",
+      "pooled": 6.689174953706811,
+      "upper": 6.998044937135807
+    },
+    "GM:C": {
+      "acts": 335,
+      "directions": 23,
+      "l2d2": 73.181039725501,
+      "lower": 8.139983992671281,
+      "model": 64.40709892272741,
+      "note": "",
+      "pooled": 8.77394080277358,
+      "upper": 9.406795854769129
+    },
+    "QW:B": {
+      "acts": 314,
+      "directions": 23,
+      "l2d2": 72.51718889496419,
+      "lower": 2.5581365031954983,
+      "model": 69.68486718454324,
+      "note": "Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded",
+      "pooled": 2.832321710420956,
+      "upper": 3.0614300538493624
+    },
+    "QW:C": {
+      "acts": 335,
+      "directions": 23,
+      "l2d2": 73.181039725501,
+      "lower": 0.4485083666013019,
+      "model": 72.45263792980704,
+      "note": "Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded",
+      "pooled": 0.728401795693955,
+      "upper": 1.0138886487784986
+    }
+  },
+  "rehearsal": false,
+  "resamples": 2000,
+  "seed": 20261123,
+  "sets": {
+    "B": {
+      "GM": {
+        "acts": 314,
+        "checks": {
+          "copied": 1443,
+          "cut": 248,
+          "empty": 0,
+          "failed": 0,
+          "n": 104374
+        },
+        "corpus_chrf": 66.0292621091014,
+        "items": 4538,
+        "items_in_file": 4557,
+        "langid": {
+          "POOLED": {
+            "excess_off_vs_reference": 0.007579556852375308,
+            "off_target_labelled": 0.023160390261694173,
+            "unscored_share": 0.15940751528158353,
+            "worst_case_paired": 0.04691781478145898
+          },
+          "bg": {
+            "excess_off_vs_reference": 0.018289995592772147,
+            "off_target_labelled": 0.030409872190392245,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.030409872190392245
+          },
+          "cs": {
+            "excess_off_vs_reference": 0.003964882469555367,
+            "off_target_labelled": 0.022939677145284623,
+            "unscored_share": 0.22190392243278978,
+            "worst_case_paired": 0.043190832966064345
+          },
+          "da": {
+            "excess_off_vs_reference": 0.004765687053216839,
+            "off_target_labelled": 0.017474185861795076,
+            "unscored_share": 0.16769501983252535,
+            "worst_case_paired": 0.02622300572939621
+          },
+          "de": {
+            "excess_off_vs_reference": 0.0009881422924901185,
+            "off_target_labelled": 0.012104743083003952,
+            "unscored_share": 0.10797708241516087,
+            "worst_case_paired": 0.024460114587924197
+          },
+          "el": {
+            "excess_off_vs_reference": 0.015425297487880123,
+            "off_target_labelled": 0.03547818422212429,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.03547818422212429
+          },
+          "es": {
+            "excess_off_vs_reference": 0.010273114507642195,
+            "off_target_labelled": 0.028313705838135805,
+            "unscored_share": 0.12053768179814897,
+            "worst_case_paired": 0.059717937417364475
+          },
+          "et": {
+            "excess_off_vs_reference": 0.010331206320267397,
+            "off_target_labelled": 0.027651169857186266,
+            "unscored_share": 0.2747906566769502,
+            "worst_case_paired": 0.038122520934332306
+          },
+          "fi": {
+            "excess_off_vs_reference": 0.014212276988206833,
+            "off_target_labelled": 0.03144844269730874,
+            "unscored_share": 0.27126487439400615,
+            "worst_case_paired": 0.05266637285147642
+          },
+          "fr": {
+            "excess_off_vs_reference": 0.0026284348864994028,
+            "off_target_labelled": 0.01099163679808841,
+            "unscored_share": 0.07778757161745262,
+            "worst_case_paired": 0.030189510797708242
+          },
+          "ga": {
+            "excess_off_vs_reference": 0.01110550227158001,
+            "off_target_labelled": 0.020949015648662292,
+            "unscored_share": 0.12692816218598502,
+            "worst_case_paired": 0.061260467166152494
+          },
+          "hr": {
+            "excess_off_vs_reference": 0.007453786523553965,
+            "off_target_labelled": 0.028622540250447227,
+            "unscored_share": 0.2609078889378581,
+            "worst_case_paired": 0.042970471573380346
+          },
+          "hu": {
+            "excess_off_vs_reference": 0.007175126229072549,
+            "off_target_labelled": 0.03348392240233856,
+            "unscored_share": 0.17078007933010136,
+            "worst_case_paired": 0.06632877919788453
+          },
+          "it": {
+            "excess_off_vs_reference": 0.0032656869605784933,
+            "off_target_labelled": 0.013062747842313973,
+            "unscored_share": 0.055310709563684446,
+            "worst_case_paired": 0.03459673865138828
+          },
+          "lt": {
+            "excess_off_vs_reference": 0.01289944297859865,
+            "off_target_labelled": 0.028437408384637937,
+            "unscored_share": 0.24834728955486998,
+            "worst_case_paired": 0.06831203173204055
+          },
+          "lv": {
+            "excess_off_vs_reference": 0.006053617757278754,
+            "off_target_labelled": 0.022196598443355434,
+            "unscored_share": 0.2355663287791979,
+            "worst_case_paired": 0.045835169678272364
+          },
+          "mt": {
+            "excess_off_vs_reference": 0.008354430379746836,
+            "off_target_labelled": 0.01949367088607595,
+            "unscored_share": 0.12957249889819303,
+            "worst_case_paired": 0.0755839576906126
+          },
+          "nl": {
+            "excess_off_vs_reference": 0.0027575833542241163,
+            "off_target_labelled": 0.013787916771120581,
+            "unscored_share": 0.12097840458351697,
+            "worst_case_paired": 0.024239753195240195
+          },
+          "pl": {
+            "excess_off_vs_reference": 0.0030344827586206895,
+            "off_target_labelled": 0.01296551724137931,
+            "unscored_share": 0.2011899515204936,
+            "worst_case_paired": 0.03680035257822829
+          },
+          "pt": {
+            "excess_off_vs_reference": 0.0042799597180261835,
+            "off_target_labelled": 0.01661631419939577,
+            "unscored_share": 0.124724548259145,
+            "worst_case_paired": 0.06412516527104452
+          },
+          "ro": {
+            "excess_off_vs_reference": 0.002600780234070221,
+            "off_target_labelled": 0.015604681404421327,
+            "unscored_share": 0.15271044513001322,
+            "worst_case_paired": 0.042309387395328336
+          },
+          "sk": {
+            "excess_off_vs_reference": 0.010998075336816057,
+            "off_target_labelled": 0.022271102557052516,
+            "unscored_share": 0.1985456148082856,
+            "worst_case_paired": 0.043190832966064345
+          },
+          "sl": {
+            "excess_off_vs_reference": 0.007437070938215103,
+            "off_target_labelled": 0.055205949656750575,
+            "unscored_share": 0.22961657117672984,
+            "worst_case_paired": 0.07139709122961657
+          },
+          "sv": {
+            "excess_off_vs_reference": 0.005305039787798408,
+            "off_target_labelled": 0.01830238726790451,
+            "unscored_share": 0.16923754958131335,
+            "worst_case_paired": 0.06170118995152049
+          }
+        },
+        "left_out_blocks": [
+          "B:32026D1138:41",
+          "B:32026D1718:48",
+          "B:32026D1726:113",
+          "B:32026D1836:0",
+          "B:32026D1948:61",
+          "B:32026D1948:64",
+          "B:32026D2360:46",
+          "B:32026D2364:41",
+          "B:32026D2405:9",
+          "B:32026R0785:117",
+          "B:32026R0785:55",
+          "B:32026R0788:34",
+          "B:32026R0788:89",
+          "B:32026R1026:105",
+          "B:32026R1168:54",
+          "B:32026R1803:41",
+          "B:32026R1842:72",
+          "B:32026R2342:38",
+          "B:32026R2523:106"
+        ],
+        "lower": 65.39535016154822,
+        "note": "",
+        "pooled": 65.82801394125738,
+        "requests_after": 104374,
+        "requests_before": 104811,
+        "rows_sha256": "090f2bec07ad665d17e6c2093635720ed27ff281d903e27752cce2a82ce30b6f",
+        "run": "GM26.b",
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+        "upper": 66.27799162640682
+      },
+      "L2D2": {
+        "acts": 314,
+        "checks": {
+          "copied": 718,
+          "cut": 133,
+          "empty": 0,
+          "failed": 0,
+          "n": 104374
+        },
+        "corpus_chrf": 72.66838891910905,
+        "items": 4538,
+        "items_in_file": 4557,
+        "langid": {
+          "POOLED": {
+            "excess_off_vs_reference": 0.0039950203712086916,
+            "off_target_labelled": 0.02381167949298325,
+            "unscored_share": 0.1534290148887654,
+            "worst_case_paired": 0.03556441259317455
+          },
+          "bg": {
+            "excess_off_vs_reference": 0.00617011899515205,
+            "off_target_labelled": 0.021595416483032173,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.021595416483032173
+          },
+          "cs": {
+            "excess_off_vs_reference": 0.0028137310073157004,
+            "off_target_labelled": 0.023635340461451885,
+            "unscored_share": 0.21683561040105773,
+            "worst_case_paired": 0.03547818422212429
+          },
+          "da": {
+            "excess_off_vs_reference": 0.005607476635514018,
+            "off_target_labelled": 0.01922563417890521,
+            "unscored_share": 0.1747465843984134,
+            "worst_case_paired": 0.031511679153812255
+          },
+          "de": {
+            "excess_off_vs_reference": 0.001962708537782139,
+            "off_target_labelled": 0.01324828263002944,
+            "unscored_share": 0.10180696342000882,
+            "worst_case_paired": 0.020493609519612165
+          },
+          "el": {
+            "excess_off_vs_reference": 0.005288673424416042,
+            "off_target_labelled": 0.02225650066108418,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.02225650066108418
+          },
+          "es": {
+            "excess_off_vs_reference": 0.010186757215619695,
+            "off_target_labelled": 0.03007518796992481,
+            "unscored_share": 0.09144997796386073,
+            "worst_case_paired": 0.03305420890260027
+          },
+          "et": {
+            "excess_off_vs_reference": 0.005250154416306362,
+            "off_target_labelled": 0.025015441630636195,
+            "unscored_share": 0.2864698104892023,
+            "worst_case_paired": 0.034156015866020274
+          },
+          "fi": {
+            "excess_off_vs_reference": 0.0015073861923424782,
+            "off_target_labelled": 0.021103406692794695,
+            "unscored_share": 0.26906126046716616,
+            "worst_case_paired": 0.0374614367562803
+          },
+          "fr": {
+            "excess_off_vs_reference": 0.0025858015984955335,
+            "off_target_labelled": 0.01151857075693465,
+            "unscored_share": 0.0625826355222565,
+            "worst_case_paired": 0.01630674305861613
+          },
+          "ga": {
+            "excess_off_vs_reference": 0.001989554837105198,
+            "off_target_labelled": 0.03158418303904501,
+            "unscored_share": 0.11392684001762891,
+            "worst_case_paired": 0.04781842221242838
+          },
+          "hr": {
+            "excess_off_vs_reference": 0.007587253414264037,
+            "off_target_labelled": 0.030349013657056147,
+            "unscored_share": 0.2739092111062142,
+            "worst_case_paired": 0.04032613486117232
+          },
+          "hu": {
+            "excess_off_vs_reference": 0.00348993288590604,
+            "off_target_labelled": 0.03704697986577181,
+            "unscored_share": 0.17915381225209343,
+            "worst_case_paired": 0.0623622741295725
+          },
+          "it": {
+            "excess_off_vs_reference": 0.0011560693641618498,
+            "off_target_labelled": 0.011791907514450866,
+            "unscored_share": 0.04693697664169238,
+            "worst_case_paired": 0.01983252534156016
+          },
+          "lt": {
+            "excess_off_vs_reference": 0.0011389521640091116,
+            "off_target_labelled": 0.019077448747152618,
+            "unscored_share": 0.2260907888937858,
+            "worst_case_paired": 0.03195240193918025
+          },
+          "lv": {
+            "excess_off_vs_reference": 0.0017167381974248926,
+            "off_target_labelled": 0.017453505007153074,
+            "unscored_share": 0.22983693256941384,
+            "worst_case_paired": 0.030409872190392245
+          },
+          "mt": {
+            "excess_off_vs_reference": 0.00818452380952381,
+            "off_target_labelled": 0.033482142857142856,
+            "unscored_share": 0.11150286469810489,
+            "worst_case_paired": 0.06963420008814455
+          },
+          "nl": {
+            "excess_off_vs_reference": 0.00274109145277847,
+            "off_target_labelled": 0.0149514079242462,
+            "unscored_share": 0.11568973115910093,
+            "worst_case_paired": 0.020273248126928163
+          },
+          "pl": {
+            "excess_off_vs_reference": 0.005797901711761457,
+            "off_target_labelled": 0.01932633903920486,
+            "unscored_share": 0.20185103569854562,
+            "worst_case_paired": 0.03856324371970031
+          },
+          "pt": {
+            "excess_off_vs_reference": 0.004869734599464329,
+            "off_target_labelled": 0.03238373508643779,
+            "unscored_share": 0.09497576024680476,
+            "worst_case_paired": 0.04385191714411635
+          },
+          "ro": {
+            "excess_off_vs_reference": 0.002343139807341838,
+            "off_target_labelled": 0.016922676386357718,
+            "unscored_share": 0.15359189070074922,
+            "worst_case_paired": 0.02600264433671221
+          },
+          "sk": {
+            "excess_off_vs_reference": 0.0010992030777686177,
+            "off_target_labelled": 0.014564440780434186,
+            "unscored_share": 0.1981048920229176,
+            "worst_case_paired": 0.022917584839136182
+          },
+          "sl": {
+            "excess_off_vs_reference": 0.004335260115606936,
+            "off_target_labelled": 0.07023121387283238,
+            "unscored_share": 0.2375495813133539,
+            "worst_case_paired": 0.0755839576906126
+          },
+          "sv": {
+            "excess_off_vs_reference": 0.0033419023136246786,
+            "off_target_labelled": 0.017480719794344474,
+            "unscored_share": 0.14279418245923314,
+            "worst_case_paired": 0.03613926840017629
+          }
+        },
+        "left_out_blocks": [
+          "B:32026D1138:41",
+          "B:32026D1718:48",
+          "B:32026D1726:113",
+          "B:32026D1836:0",
+          "B:32026D1948:61",
+          "B:32026D1948:64",
+          "B:32026D2360:46",
+          "B:32026D2364:41",
+          "B:32026D2405:9",
+          "B:32026R0785:117",
+          "B:32026R0785:55",
+          "B:32026R0788:34",
+          "B:32026R0788:89",
+          "B:32026R1026:105",
+          "B:32026R1168:54",
+          "B:32026R1803:41",
+          "B:32026R1842:72",
+          "B:32026R2342:38",
+          "B:32026R2523:106"
+        ],
+        "lower": 71.9236670875669,
+        "note": "",
+        "pooled": 72.51718889496419,
+        "requests_after": 104374,
+        "requests_before": 104811,
+        "rows_sha256": "6b6433ef28569dae7cbad219b7ccc33e1af6ac9b9df3a55d6ad98aa9375804ea",
+        "run": "l2d2.sb",
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+        "upper": 73.12251297069731
+      },
+      "QW": {
+        "acts": 314,
+        "checks": {
+          "copied": 593,
+          "cut": 14,
+          "empty": 0,
+          "failed": 0,
+          "n": 104374
+        },
+        "corpus_chrf": 69.88176151993436,
+        "items": 4538,
+        "items_in_file": 4557,
+        "langid": {
+          "POOLED": {
+            "excess_off_vs_reference": 0.004304616957237776,
+            "off_target_labelled": 0.021386790845590323,
+            "unscored_share": 0.15644700787552457,
+            "worst_case_paired": 0.04046984881292276
+          },
+          "bg": {
+            "excess_off_vs_reference": 0.007051564565888057,
+            "off_target_labelled": 0.017188188629352136,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.017188188629352136
+          },
+          "cs": {
+            "excess_off_vs_reference": 0.004814500141602946,
+            "off_target_labelled": 0.025771736052109882,
+            "unscored_share": 0.22190392243278978,
+            "worst_case_paired": 0.045835169678272364
+          },
+          "da": {
+            "excess_off_vs_reference": 0.0034183539311070208,
+            "off_target_labelled": 0.015514067841178017,
+            "unscored_share": 0.1619656236227413,
+            "worst_case_paired": 0.0251211987659762
+          },
+          "de": {
+            "excess_off_vs_reference": 0.0004869734599464329,
+            "off_target_labelled": 0.01241782322863404,
+            "unscored_share": 0.09497576024680476,
+            "worst_case_paired": 0.019391802556192154
+          },
+          "el": {
+            "excess_off_vs_reference": 0.0033054208902600266,
+            "off_target_labelled": 0.01851035698545615,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.01851035698545615
+          },
+          "es": {
+            "excess_off_vs_reference": 0.007881773399014778,
+            "off_target_labelled": 0.026600985221674877,
+            "unscored_share": 0.10533274570295284,
+            "worst_case_paired": 0.04098721903922433
+          },
+          "et": {
+            "excess_off_vs_reference": 0.007386888273314866,
+            "off_target_labelled": 0.023391812865497075,
+            "unscored_share": 0.2840458351696783,
+            "worst_case_paired": 0.0370207139709123
+          },
+          "fi": {
+            "excess_off_vs_reference": 0.0024227740763173833,
+            "off_target_labelled": 0.020290732889158086,
+            "unscored_share": 0.2723666813574262,
+            "worst_case_paired": 0.04032613486117232
+          },
+          "fr": {
+            "excess_off_vs_reference": 0.004260355029585799,
+            "off_target_labelled": 0.012307692307692308,
+            "unscored_share": 0.06897311591009256,
+            "worst_case_paired": 0.02247686205376818
+          },
+          "ga": {
+            "excess_off_vs_reference": 0.002982107355864811,
+            "off_target_labelled": 0.02882703777335984,
+            "unscored_share": 0.1132657558395769,
+            "worst_case_paired": 0.061921551344204497
+          },
+          "hr": {
+            "excess_off_vs_reference": 0.011084481725584181,
+            "off_target_labelled": 0.033553025763930495,
+            "unscored_share": 0.26443367122080214,
+            "worst_case_paired": 0.045614808285588365
+          },
+          "hu": {
+            "excess_off_vs_reference": 0.0034871244635193135,
+            "off_target_labelled": 0.032188841201716736,
+            "unscored_share": 0.17849272807404143,
+            "worst_case_paired": 0.06434552666372852
+          },
+          "it": {
+            "excess_off_vs_reference": 0.0011706860220088973,
+            "off_target_labelled": 0.011940997424490752,
+            "unscored_share": 0.05883649184662847,
+            "worst_case_paired": 0.031070956368444248
+          },
+          "lt": {
+            "excess_off_vs_reference": 0.006974716652136007,
+            "off_target_labelled": 0.025573961057832027,
+            "unscored_share": 0.24173644777434994,
+            "worst_case_paired": 0.05266637285147642
+          },
+          "lv": {
+            "excess_off_vs_reference": 0.003733486502010339,
+            "off_target_labelled": 0.017805858701895463,
+            "unscored_share": 0.23270163067430585,
+            "worst_case_paired": 0.04120758043190833
+          },
+          "mt": {
+            "excess_off_vs_reference": 0.0042037586547972305,
+            "off_target_labelled": 0.01805143422354105,
+            "unscored_share": 0.10885852798589687,
+            "worst_case_paired": 0.05090348171000441
+          },
+          "nl": {
+            "excess_off_vs_reference": 0.0029865604778496766,
+            "off_target_labelled": 0.013190642110502738,
+            "unscored_share": 0.11458792419568092,
+            "worst_case_paired": 0.01873071837814015
+          },
+          "pl": {
+            "excess_off_vs_reference": 0.0013777900248002205,
+            "off_target_labelled": 0.014053458252962248,
+            "unscored_share": 0.2003085059497576,
+            "worst_case_paired": 0.041427941824592335
+          },
+          "pt": {
+            "excess_off_vs_reference": 0.004233067729083665,
+            "off_target_labelled": 0.017679282868525898,
+            "unscored_share": 0.11502864698104892,
+            "worst_case_paired": 0.051344204495372414
+          },
+          "ro": {
+            "excess_off_vs_reference": 0.00547302580140735,
+            "off_target_labelled": 0.019807140995569454,
+            "unscored_share": 0.15447333627148524,
+            "worst_case_paired": 0.04120758043190833
+          },
+          "sk": {
+            "excess_off_vs_reference": 0.0019673974142776843,
+            "off_target_labelled": 0.016301292861157952,
+            "unscored_share": 0.21595416483032173,
+            "worst_case_paired": 0.03966505068312032
+          },
+          "sl": {
+            "excess_off_vs_reference": 0.006616800920598389,
+            "off_target_labelled": 0.0661680092059839,
+            "unscored_share": 0.23402379903040987,
+            "worst_case_paired": 0.07602468047598061
+          },
+          "sv": {
+            "excess_off_vs_reference": 0.003133159268929504,
+            "off_target_labelled": 0.014621409921671017,
+            "unscored_share": 0.15601586602027326,
+            "worst_case_paired": 0.04781842221242838
+          }
+        },
+        "left_out_blocks": [
+          "B:32026D1138:41",
+          "B:32026D1718:48",
+          "B:32026D1726:113",
+          "B:32026D1836:0",
+          "B:32026D1948:61",
+          "B:32026D1948:64",
+          "B:32026D2360:46",
+          "B:32026D2364:41",
+          "B:32026D2405:9",
+          "B:32026R0785:117",
+          "B:32026R0785:55",
+          "B:32026R0788:34",
+          "B:32026R0788:89",
+          "B:32026R1026:105",
+          "B:32026R1168:54",
+          "B:32026R1803:41",
+          "B:32026R1842:72",
+          "B:32026R2342:38",
+          "B:32026R2523:106"
+        ],
+        "lower": 69.17290343499161,
+        "note": "Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded",
+        "pooled": 69.68486718454324,
+        "requests_after": 104374,
+        "requests_before": 104811,
+        "rows_sha256": "38c481108391a1a303305a619f14e8d35509fb30bba7737aa53e1eb482553fd3",
+        "run": "QW27.b",
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+        "upper": 70.21238362896595
+      }
+    },
+    "C": {
+      "GM": {
+        "acts": 335,
+        "checks": {
+          "copied": 166,
+          "cut": 201,
+          "empty": 0,
+          "failed": 0,
+          "n": 41179
+        },
+        "corpus_chrf": 64.35279220167698,
+        "items": 2087,
+        "items_in_file": 2101,
+        "langid": {
+          "POOLED": {
+            "excess_off_vs_reference": 0.020193581840179754,
+            "off_target_labelled": 0.0491732442242323,
+            "unscored_share": 0.15699749872507832,
+            "worst_case_paired": 0.13638019378809588
+          },
+          "bg": {
+            "excess_off_vs_reference": 0.02839643652561247,
+            "off_target_labelled": 0.04287305122494432,
+            "unscored_share": 0.013186813186813187,
+            "worst_case_paired": 0.05549450549450549
+          },
+          "cs": {
+            "excess_off_vs_reference": 0.009927200529450696,
+            "off_target_labelled": 0.04037061548643282,
+            "unscored_share": 0.15774804905239687,
+            "worst_case_paired": 0.0947603121516165
+          },
+          "da": {
+            "excess_off_vs_reference": 0.016587677725118485,
+            "off_target_labelled": 0.05687203791469194,
+            "unscored_share": 0.30477759472817134,
+            "worst_case_paired": 0.26963207029104885
+          },
+          "de": {
+            "excess_off_vs_reference": 0.010108303249097473,
+            "off_target_labelled": 0.038267148014440436,
+            "unscored_share": 0.23522915516289342,
+            "worst_case_paired": 0.20706791827719492
+          },
+          "el": {
+            "excess_off_vs_reference": 0.11086474501108648,
+            "off_target_labelled": 0.12527716186252771,
+            "unscored_share": 0.008246289169873557,
+            "worst_case_paired": 0.13249037932930183
+          },
+          "es": {
+            "excess_off_vs_reference": 0.013831258644536652,
+            "off_target_labelled": 0.05739972337482711,
+            "unscored_share": 0.15881326352530542,
+            "worst_case_paired": 0.14077952297847585
+          },
+          "et": {
+            "excess_off_vs_reference": 0.006333122229259025,
+            "off_target_labelled": 0.03229892336922103,
+            "unscored_share": 0.11689038031319911,
+            "worst_case_paired": 0.04809843400447427
+          },
+          "fi": {
+            "excess_off_vs_reference": 0.013680781758957655,
+            "off_target_labelled": 0.040390879478827364,
+            "unscored_share": 0.13909141895681434,
+            "worst_case_paired": 0.08749298934380258
+          },
+          "fr": {
+            "excess_off_vs_reference": 0.00728476821192053,
+            "off_target_labelled": 0.030463576158940398,
+            "unscored_share": 0.1396011396011396,
+            "worst_case_paired": 0.14643874643874644
+          },
+          "ga": {
+            "excess_off_vs_reference": 0.013956310679611651,
+            "off_target_labelled": 0.05157766990291262,
+            "unscored_share": 0.16302691721686136,
+            "worst_case_paired": 0.18638902996444895
+          },
+          "hr": {
+            "excess_off_vs_reference": 0.008295625942684766,
+            "off_target_labelled": 0.038461538461538464,
+            "unscored_share": 0.2738225629791895,
+            "worst_case_paired": 0.192223439211391
+          },
+          "hu": {
+            "excess_off_vs_reference": 0.018912529550827423,
+            "off_target_labelled": 0.07801418439716312,
+            "unscored_share": 0.048368953880764905,
+            "worst_case_paired": 0.10067491563554555
+          },
+          "it": {
+            "excess_off_vs_reference": 0.005428226779252111,
+            "off_target_labelled": 0.033172496984318456,
+            "unscored_share": 0.06696679797411367,
+            "worst_case_paired": 0.08103545301069218
+          },
+          "lt": {
+            "excess_off_vs_reference": 0.08573436401967674,
+            "off_target_labelled": 0.1061138439915671,
+            "unscored_share": 0.2054718034617532,
+            "worst_case_paired": 0.19932998324958123
+          },
+          "lv": {
+            "excess_off_vs_reference": 0.006191950464396285,
+            "off_target_labelled": 0.02786377708978328,
+            "unscored_share": 0.13866666666666666,
+            "worst_case_paired": 0.058666666666666666
+          },
+          "mt": {
+            "excess_off_vs_reference": 0.009497206703910615,
+            "off_target_labelled": 0.04022346368715084,
+            "unscored_share": 0.08952187182095625,
+            "worst_case_paired": 0.0676500508646999
+          },
+          "nl": {
+            "excess_off_vs_reference": 0.009946949602122016,
+            "off_target_labelled": 0.03912466843501326,
+            "unscored_share": 0.16361619523017193,
+            "worst_case_paired": 0.13643926788685523
+          },
+          "pl": {
+            "excess_off_vs_reference": 0.01126126126126126,
+            "off_target_labelled": 0.03903903903903904,
+            "unscored_share": 0.2657111356119074,
+            "worst_case_paired": 0.19790518191841236
+          },
+          "pt": {
+            "excess_off_vs_reference": 0.009084556254367574,
+            "off_target_labelled": 0.037037037037037035,
+            "unscored_share": 0.1832191780821918,
+            "worst_case_paired": 0.18949771689497716
+          },
+          "ro": {
+            "excess_off_vs_reference": 0.019649122807017545,
+            "off_target_labelled": 0.041403508771929824,
+            "unscored_share": 0.21530837004405287,
+            "worst_case_paired": 0.17070484581497797
+          },
+          "sk": {
+            "excess_off_vs_reference": 0.010925449871465296,
+            "off_target_labelled": 0.03534704370179949,
+            "unscored_share": 0.14080618442849255,
+            "worst_case_paired": 0.09552733296521258
+          },
+          "sl": {
+            "excess_off_vs_reference": 0.007580543272267846,
+            "off_target_labelled": 0.035375868603916616,
+            "unscored_share": 0.13544511196067724,
+            "worst_case_paired": 0.06499180775532495
+          },
+          "sv": {
+            "excess_off_vs_reference": 0.013136288998357963,
+            "off_target_labelled": 0.04926108374384237,
+            "unscored_share": 0.25504587155963304,
+            "worst_case_paired": 0.20733944954128442
+          }
+        },
+        "left_out_blocks": [
+          "C:32026D1105:65",
+          "C:32026D1345:27",
+          "C:32026D1715:24",
+          "C:32026D1819:102",
+          "C:32026D1934:49",
+          "C:32026D2251:49",
+          "C:32026D2368:34",
+          "C:32026D2369:40",
+          "C:32026R1022:86",
+          "C:32026R1037:46",
+          "C:32026R1047:407",
+          "C:32026R1073:400",
+          "C:32026R1304:48",
+          "C:32026R2403:46"
+        ],
+        "lower": 63.87215093939543,
+        "note": "",
+        "pooled": 64.40709892272741,
+        "requests_after": 41179,
+        "requests_before": 41402,
+        "rows_sha256": "a300a8cc73df4c71c8633fa366c83cf09c48341f1f4aec47c0f11d6a155c06e3",
+        "run": "GM26.c",
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+        "upper": 64.9705245777393
+      },
+      "L2D2": {
+        "acts": 335,
+        "checks": {
+          "copied": 238,
+          "cut": 176,
+          "empty": 0,
+          "failed": 0,
+          "n": 41179
+        },
+        "corpus_chrf": 73.25507474225151,
+        "items": 2087,
+        "items_in_file": 2101,
+        "langid": {
+          "POOLED": {
+            "excess_off_vs_reference": 0.00681310009206892,
+            "off_target_labelled": 0.03411811127186637,
+            "unscored_share": 0.076835280118507,
+            "worst_case_paired": 0.04482867480997596
+          },
+          "bg": {
+            "excess_off_vs_reference": 0.0011001100110011,
+            "off_target_labelled": 0.01485148514851485,
+            "unscored_share": 0.001098901098901099,
+            "worst_case_paired": 0.015934065934065933
+          },
+          "cs": {
+            "excess_off_vs_reference": 0.0025889967637540453,
+            "off_target_labelled": 0.025889967637540454,
+            "unscored_share": 0.13879598662207357,
+            "worst_case_paired": 0.061872909698996656
+          },
+          "da": {
+            "excess_off_vs_reference": 0.005995203836930456,
+            "off_target_labelled": 0.02997601918465228,
+            "unscored_share": 0.08401976935749589,
+            "worst_case_paired": 0.040637012630422846
+          },
+          "de": {
+            "excess_off_vs_reference": 0.007633587786259542,
+            "off_target_labelled": 0.02701115678214915,
+            "unscored_share": 0.05963556046383214,
+            "worst_case_paired": 0.030369961347321922
+          },
+          "el": {
+            "excess_off_vs_reference": 0.034634414513468936,
+            "off_target_labelled": 0.04782847718526663,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.04782847718526663
+          },
+          "es": {
+            "excess_off_vs_reference": 0.009439899307740718,
+            "off_target_labelled": 0.04719949653870359,
+            "unscored_share": 0.07562536358347877,
+            "worst_case_paired": 0.051774287376381616
+          },
+          "et": {
+            "excess_off_vs_reference": 0.003213367609254499,
+            "off_target_labelled": 0.02956298200514139,
+            "unscored_share": 0.1297539149888143,
+            "worst_case_paired": 0.05425055928411633
+          },
+          "fi": {
+            "excess_off_vs_reference": 0.005034612964128383,
+            "off_target_labelled": 0.030207677784770296,
+            "unscored_share": 0.10880538418395962,
+            "worst_case_paired": 0.044868199663488505
+          },
+          "fr": {
+            "excess_off_vs_reference": 0.01048951048951049,
+            "off_target_labelled": 0.03146853146853147,
+            "unscored_share": 0.022222222222222223,
+            "worst_case_paired": 0.03361823361823362
+          },
+          "ga": {
+            "excess_off_vs_reference": 0.008385744234800839,
+            "off_target_labelled": 0.0749475890985325,
+            "unscored_share": 0.030980192991366177,
+            "worst_case_paired": 0.08024377856780092
+          },
+          "hr": {
+            "excess_off_vs_reference": 0.005579665220086794,
+            "off_target_labelled": 0.026038437693738377,
+            "unscored_share": 0.11664841182913473,
+            "worst_case_paired": 0.03285870755750274
+          },
+          "hu": {
+            "excess_off_vs_reference": 0.005278592375366569,
+            "off_target_labelled": 0.06510263929618769,
+            "unscored_share": 0.04105736782902137,
+            "worst_case_paired": 0.07255343082114736
+          },
+          "it": {
+            "excess_off_vs_reference": 0.00411764705882353,
+            "off_target_labelled": 0.024705882352941175,
+            "unscored_share": 0.04333145751266179,
+            "worst_case_paired": 0.05233539673607203
+          },
+          "lt": {
+            "excess_off_vs_reference": 0.007532956685499058,
+            "off_target_labelled": 0.027620841180163214,
+            "unscored_share": 0.11055276381909548,
+            "worst_case_paired": 0.03685092127303183
+          },
+          "lv": {
+            "excess_off_vs_reference": 0.0015026296018031556,
+            "off_target_labelled": 0.024793388429752067,
+            "unscored_share": 0.11266666666666666,
+            "worst_case_paired": 0.030666666666666665
+          },
+          "mt": {
+            "excess_off_vs_reference": 0.007065217391304348,
+            "off_target_labelled": 0.044021739130434785,
+            "unscored_share": 0.06408952187182096,
+            "worst_case_paired": 0.045269582909460836
+          },
+          "nl": {
+            "excess_off_vs_reference": 0.002962085308056872,
+            "off_target_labelled": 0.0254739336492891,
+            "unscored_share": 0.06378258458125347,
+            "worst_case_paired": 0.028840820854132
+          },
+          "pl": {
+            "excess_off_vs_reference": 0.0024554941682013503,
+            "off_target_labelled": 0.020257826887661142,
+            "unscored_share": 0.1019845644983462,
+            "worst_case_paired": 0.025909592061742006
+          },
+          "pt": {
+            "excess_off_vs_reference": 0.005415162454873646,
+            "off_target_labelled": 0.048134777376654635,
+            "unscored_share": 0.05136986301369863,
+            "worst_case_paired": 0.07648401826484018
+          },
+          "ro": {
+            "excess_off_vs_reference": 0.004199160167966407,
+            "off_target_labelled": 0.022195560887822437,
+            "unscored_share": 0.08204845814977973,
+            "worst_case_paired": 0.026982378854625552
+          },
+          "sk": {
+            "excess_off_vs_reference": 0.00685785536159601,
+            "off_target_labelled": 0.026184538653366583,
+            "unscored_share": 0.11430149088901159,
+            "worst_case_paired": 0.040861402540033134
+          },
+          "sl": {
+            "excess_off_vs_reference": 0.006230529595015576,
+            "off_target_labelled": 0.029283489096573207,
+            "unscored_share": 0.12342981977061715,
+            "worst_case_paired": 0.0480611687602403
+          },
+          "sv": {
+            "excess_off_vs_reference": 0.004771642808452625,
+            "off_target_labelled": 0.03135650988411725,
+            "unscored_share": 0.10275229357798166,
+            "worst_case_paired": 0.04892966360856269
+          }
+        },
+        "left_out_blocks": [
+          "C:32026D1105:65",
+          "C:32026D1345:27",
+          "C:32026D1715:24",
+          "C:32026D1819:102",
+          "C:32026D1934:49",
+          "C:32026D2251:49",
+          "C:32026D2368:34",
+          "C:32026D2369:40",
+          "C:32026R1022:86",
+          "C:32026R1037:46",
+          "C:32026R1047:407",
+          "C:32026R1073:400",
+          "C:32026R1304:48",
+          "C:32026R2403:46"
+        ],
+        "lower": 72.47059948574062,
+        "note": "",
+        "pooled": 73.181039725501,
+        "requests_after": 41179,
+        "requests_before": 41402,
+        "rows_sha256": "4622217629893c27466fd698b94d18504c266a480f4ffc5df224108df07445a3",
+        "run": "l2d2.sc",
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+        "upper": 73.90778352281339
+      },
+      "QW": {
+        "acts": 335,
+        "checks": {
+          "copied": 96,
+          "cut": 55,
+          "empty": 0,
+          "failed": 0,
+          "n": 41179
+        },
+        "corpus_chrf": 72.50834499516897,
+        "items": 2087,
+        "items_in_file": 2101,
+        "langid": {
+          "POOLED": {
+            "excess_off_vs_reference": 0.006968549489849585,
+            "off_target_labelled": 0.031056063952876828,
+            "unscored_share": 0.07651958522547901,
+            "worst_case_paired": 0.04142888365428981
+          },
+          "bg": {
+            "excess_off_vs_reference": 0.0,
+            "off_target_labelled": 0.00989010989010989,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.00989010989010989
+          },
+          "cs": {
+            "excess_off_vs_reference": 0.004361370716510903,
+            "off_target_labelled": 0.02679127725856698,
+            "unscored_share": 0.10535117056856187,
+            "worst_case_paired": 0.03288740245261984
+          },
+          "da": {
+            "excess_off_vs_reference": 0.006571087216248507,
+            "off_target_labelled": 0.032855436081242535,
+            "unscored_share": 0.08072487644151564,
+            "worst_case_paired": 0.040637012630422846
+          },
+          "de": {
+            "excess_off_vs_reference": 0.004705882352941176,
+            "off_target_labelled": 0.03,
+            "unscored_share": 0.061292103810049695,
+            "worst_case_paired": 0.03147432357813363
+          },
+          "el": {
+            "excess_off_vs_reference": 0.036833424958768554,
+            "off_target_labelled": 0.04507971412864211,
+            "unscored_share": 0.0,
+            "worst_case_paired": 0.04507971412864211
+          },
+          "es": {
+            "excess_off_vs_reference": 0.010658307210031349,
+            "off_target_labelled": 0.050156739811912224,
+            "unscored_share": 0.07213496218731821,
+            "worst_case_paired": 0.05235602094240838
+          },
+          "et": {
+            "excess_off_vs_reference": 0.003780718336483932,
+            "off_target_labelled": 0.028985507246376812,
+            "unscored_share": 0.11241610738255034,
+            "worst_case_paired": 0.03523489932885906
+          },
+          "fi": {
+            "excess_off_vs_reference": 0.0050062578222778474,
+            "off_target_labelled": 0.02753441802252816,
+            "unscored_share": 0.10375771172181716,
+            "worst_case_paired": 0.03925967470555244
+          },
+          "fr": {
+            "excess_off_vs_reference": 0.011104617182933957,
+            "off_target_labelled": 0.03272939801285798,
+            "unscored_share": 0.02507122507122507,
+            "worst_case_paired": 0.037037037037037035
+          },
+          "ga": {
+            "excess_off_vs_reference": 0.009972299168975069,
+            "off_target_labelled": 0.026592797783933517,
+            "unscored_share": 0.08329101066531235,
+            "worst_case_paired": 0.08379888268156424
+          },
+          "hr": {
+            "excess_off_vs_reference": 0.004320987654320987,
+            "off_target_labelled": 0.028395061728395062,
+            "unscored_share": 0.11281489594742607,
+            "worst_case_paired": 0.03231106243154436
+          },
+          "hu": {
+            "excess_off_vs_reference": 0.007633587786259542,
+            "off_target_labelled": 0.06576629477392835,
+            "unscored_share": 0.0421822272215973,
+            "worst_case_paired": 0.07424071991001124
+          },
+          "it": {
+            "excess_off_vs_reference": 0.0011890606420927466,
+            "off_target_labelled": 0.021997621878715814,
+            "unscored_share": 0.05346088913899831,
+            "worst_case_paired": 0.05908835115362971
+          },
+          "lt": {
+            "excess_off_vs_reference": 0.0031426775612822125,
+            "off_target_labelled": 0.01948460087994972,
+            "unscored_share": 0.11166945840312674,
+            "worst_case_paired": 0.02680067001675042
+          },
+          "lv": {
+            "excess_off_vs_reference": 0.002260738507912585,
+            "off_target_labelled": 0.023360964581763375,
+            "unscored_share": 0.11533333333333333,
+            "worst_case_paired": 0.03
+          },
+          "mt": {
+            "excess_off_vs_reference": 0.00544069640914037,
+            "off_target_labelled": 0.03917301414581066,
+            "unscored_share": 0.06510681586978637,
+            "worst_case_paired": 0.041200406917599186
+          },
+          "nl": {
+            "excess_off_vs_reference": 0.005924170616113744,
+            "off_target_labelled": 0.03376777251184834,
+            "unscored_share": 0.06378258458125347,
+            "worst_case_paired": 0.03549639489739324
+          },
+          "pl": {
+            "excess_off_vs_reference": 0.0036652412950519244,
+            "off_target_labelled": 0.02565668906536347,
+            "unscored_share": 0.09757442116868799,
+            "worst_case_paired": 0.02866593164277839
+          },
+          "pt": {
+            "excess_off_vs_reference": 0.0073439412484700125,
+            "off_target_labelled": 0.03182374541003672,
+            "unscored_share": 0.06735159817351598,
+            "worst_case_paired": 0.0747716894977169
+          },
+          "ro": {
+            "excess_off_vs_reference": 0.006555423122765197,
+            "off_target_labelled": 0.02562574493444577,
+            "unscored_share": 0.07599118942731277,
+            "worst_case_paired": 0.02753303964757709
+          },
+          "sk": {
+            "excess_off_vs_reference": 0.004353233830845771,
+            "off_target_labelled": 0.022388059701492536,
+            "unscored_share": 0.11209276642738818,
+            "worst_case_paired": 0.03313086692435119
+          },
+          "sl": {
+            "excess_off_vs_reference": 0.004923076923076923,
+            "off_target_labelled": 0.028307692307692308,
+            "unscored_share": 0.11250682687056253,
+            "worst_case_paired": 0.03659202621518296
+          },
+          "sv": {
+            "excess_off_vs_reference": 0.006743088334457181,
+            "off_target_labelled": 0.03573836817262306,
+            "unscored_share": 0.09296636085626911,
+            "worst_case_paired": 0.04220183486238532
+          }
+        },
+        "left_out_blocks": [
+          "C:32026D1105:65",
+          "C:32026D1345:27",
+          "C:32026D1715:24",
+          "C:32026D1819:102",
+          "C:32026D1934:49",
+          "C:32026D2251:49",
+          "C:32026D2368:34",
+          "C:32026D2369:40",
+          "C:32026R1022:86",
+          "C:32026R1037:46",
+          "C:32026R1047:407",
+          "C:32026R1073:400",
+          "C:32026R1304:48",
+          "C:32026R2403:46"
+        ],
+        "lower": 71.7262929789759,
+        "note": "Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded",
+        "pooled": 72.45263792980704,
+        "requests_after": 41179,
+        "requests_before": 41402,
+        "rows_sha256": "c5748ae86b4e7a7f8a2571f75dba8a30d25ce753934ccf5e9e9e28aee2f818d9",
+        "run": "QW27.c",
+        "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+        "upper": 73.20560485245568
+      }
+    }
+  },
+  "unit": "act"
+}

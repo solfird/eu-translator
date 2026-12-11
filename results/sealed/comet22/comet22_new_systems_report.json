@@ -1,0 +1,109 @@
+{
+ "seed": 20261123,
+ "resamples": 2000,
+ "rows": [
+  {
+   "system": "EU17",
+   "set": "B",
+   "directions": 22,
+   "acts": 314,
+   "final": 0.9078577571085865,
+   "system_pooled": 0.8718205889384472,
+   "final_minus_system": 0.036037168170139355,
+   "lower": 0.03481580368039108,
+   "upper": 0.037275159118040455
+  },
+  {
+   "system": "EU17",
+   "set": "C",
+   "directions": 22,
+   "acts": 335,
+   "final": 0.899602405082157,
+   "system_pooled": 0.8182816152810752,
+   "final_minus_system": 0.08132078980108182,
+   "lower": 0.07763131246053483,
+   "upper": 0.08513989030458248
+  },
+  {
+   "system": "EU17",
+   "set": "D-real",
+   "directions": 10,
+   "final": 0.9093040645786855,
+   "system_pooled": 0.8978629826087522,
+   "final_minus_system": 0.01144108196993332
+  },
+  {
+   "system": "EU17",
+   "set": "D-synth",
+   "directions": 44,
+   "final": 0.9128403444801173,
+   "system_pooled": 0.8938000642377908,
+   "final_minus_system": 0.019040280242326513
+  },
+  {
+   "system": "NG13",
+   "set": "B",
+   "directions": 22,
+   "acts": 314,
+   "final": 0.9078577571085865,
+   "system_pooled": 0.8964659977396668,
+   "final_minus_system": 0.011391759368919674,
+   "lower": 0.009770020045157002,
+   "upper": 0.012973098490426804
+  },
+  {
+   "system": "NG13",
+   "set": "D-real",
+   "directions": 10,
+   "final": 0.9093040645786855,
+   "system_pooled": 0.9042940236379737,
+   "final_minus_system": 0.00501004094071178
+  },
+  {
+   "system": "NG13",
+   "set": "D-synth",
+   "directions": 44,
+   "final": 0.9128403444801173,
+   "system_pooled": 0.9039421670797293,
+   "final_minus_system": 0.008898177400388008
+  },
+  {
+   "system": "TP2B",
+   "set": "B",
+   "directions": 13,
+   "acts": 314,
+   "final": 0.9067441995227264,
+   "system_pooled": 0.9054510997961359,
+   "final_minus_system": 0.0012930997265905297,
+   "lower": 0.0005888691633766097,
+   "upper": 0.0019474549047683997
+  },
+  {
+   "system": "TP2B",
+   "set": "C",
+   "directions": 13,
+   "acts": 333,
+   "final": 0.8983241978901084,
+   "system_pooled": 0.8883111289484084,
+   "final_minus_system": 0.010013068941700065,
+   "lower": 0.008326478937499066,
+   "upper": 0.011739311157112988
+  },
+  {
+   "system": "TP2B",
+   "set": "D-real",
+   "directions": 10,
+   "final": 0.9093040645786855,
+   "system_pooled": 0.9082958029732264,
+   "final_minus_system": 0.001008261605459082
+  },
+  {
+   "system": "TP2B",
+   "set": "D-synth",
+   "directions": 26,
+   "final": 0.916123184580586,
+   "system_pooled": 0.9179960907510542,
+   "final_minus_system": -0.0018729061704682026
+  }
+ ]
+}

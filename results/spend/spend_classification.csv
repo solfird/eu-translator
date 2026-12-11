@@ -1,0 +1,292 @@
+category,ledger,item,usd
+evaluation,study/comet/spend.json,comet-c1,0.8826
+evaluation,study/comet/spend.json,comet-c1,1.0852
+evaluation,study/comet/spend.json,comet-c2,0.8222
+evaluation,study/comet/spend.json,comet-c3,0.7800
+evaluation,study/diag/spend.json,pilot-score-d1a,1.6354
+evaluation,study/diag/spend.json,pilot-score-d1b,0.1924
+evaluation,study/diag/spend.json,pilot-score-d1b,0.9450
+evaluation,study/diag/spend.json,pilot-score-d2f,0.3876
+evaluation,study/diag/spend.json,pilot-score-d2v,0.5734
+evaluation,study/diag/spend.json,pilot-score-d4f,0.4078
+evaluation,study/diag/spend.json,pilot-score-d4v,0.0118
+evaluation,study/diag/spend.json,pilot-score-d4v,0.6344
+evaluation,study/diag/spend.json,pilot-score-d5f,0.0088
+evaluation,study/diag/spend.json,pilot-score-d5f,0.0244
+evaluation,study/diag/spend.json,pilot-score-d5f,0.0308
+evaluation,study/diag/spend.json,pilot-score-d5f,0.0330
+evaluation,study/diag/spend.json,pilot-score-d5f,0.0714
+evaluation,study/diag/spend.json,pilot-score-d5f,0.1514
+evaluation,study/diag/spend.json,pilot-score-d5f,0.2004
+evaluation,study/diag/spend.json,pilot-score-d5f,0.4432
+evaluation,study/diag/spend.json,pilot-score-d5v,0.1780
+evaluation,study/diag/spend.json,pilot-score-d5v,0.7212
+evaluation,study/diag/spend.json,pilot-score-d6f,0.3450
+evaluation,study/diag/spend.json,pilot-score-d6v,0.5992
+evaluation,study/diag/spend.json,pilot-score-d7f,0.0000
+evaluation,study/diag/spend.json,pilot-score-d7f,0.1916
+evaluation,study/diag/spend.json,pilot-score-d7f,0.2958
+evaluation,study/diag/spend.json,pilot-score-d7f,0.3144
+evaluation,study/diag/spend.json,pilot-score-d7f,0.4662
+evaluation,study/diag/spend.json,pilot-score-d7v,0.0000
+evaluation,study/diag/spend.json,pilot-score-d7v,0.2434
+evaluation,study/diag/spend.json,pilot-score-d7v,0.2992
+evaluation,study/diag/spend.json,pilot-score-d7v,0.6754
+evaluation,study/diag/spend.json,pilot-score-d8f,0.4488
+evaluation,study/diag/spend.json,pilot-score-d8v,0.6080
+evaluation,study/diag/spend.json,pilot-score-d9af,0.4290
+evaluation,study/diag/spend.json,pilot-score-d9av,0.6698
+evaluation,study/diag/spend.json,pilot-score-d9bf,0.3760
+evaluation,study/diag/spend.json,pilot-score-d9bv,0.0000
+evaluation,study/diag/spend.json,pilot-score-d9bv,0.6198
+evaluation,study/gsota/spend.json,gsota-a2v-vbvc,0.1538
+evaluation,study/gsota/spend.json,gsota-a2v-vbvc,0.7896
+evaluation,study/gsota/spend.json,gsota-eu9b,0.2634
+evaluation,study/gsota/spend.json,gsota-eu9b-vb,0.5478
+evaluation,study/gsota/spend.json,gsota-eu9b-vcvb,0.2404
+evaluation,study/gsota/spend.json,gsota-eu9b-vcvb,1.3000
+evaluation,study/gsota/spend.json,gsota-gm26-devvc,2.2405
+evaluation,study/gsota/spend.json,gsota-gm26-vb,1.3511
+evaluation,study/gsota/spend.json,gsota-qw27,1.8950
+evaluation,study/gsota/spend.json,gsota-qw27-vb,0.0000
+evaluation,study/gsota/spend.json,gsota-qw27-vb,3.4121
+evaluation,study/gsota/spend.json,gsota-qw27-vc,5.1769
+evaluation,study/gsota/spend.json,gsota-tp2b,0.1528
+evaluation,study/gsota/spend.json,gsota-tp2b-vcvb,0.0000
+evaluation,study/gsota/spend.json,gsota-tp2b-vcvb,0.3440
+evaluation,study/gsota/spend.json,pilot-score-g1,0.3688
+evaluation,study/gsota/spend.json,pilot-score-g2,0.3948
+evaluation,study/gsota/spend.json,pilot-score-g3,0.6116
+evaluation,study/knowcheck/spend.json,knowcheck-eu9b,0.4186
+evaluation,study/knowcheck/spend.json,knowcheck-k0,0.3318
+evaluation,study/knowcheck/spend.json,knowcheck-k0-choice,0.2956
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.2156
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.2318
+evaluation,study/knowcheck/spend.json,knowcheck-k1,0.3514
+evaluation,study/knowcheck/spend.json,knowcheck-k1-choice,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k1-choice,0.1942
+evaluation,study/knowcheck/spend.json,knowcheck-k1-choice,0.3432
+evaluation,study/knowcheck/spend.json,knowcheck-k2,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k2,0.3032
+evaluation,study/knowcheck/spend.json,knowcheck-k2-choice,0.0000
+evaluation,study/knowcheck/spend.json,knowcheck-k2-choice,0.2714
+evaluation,study/knowcheck/spend.json,knowcheck-qw27,2.7424
+evaluation,study/l1/spend.json,comet-cfull,0.5958
+evaluation,study/l1/spend.json,comet-cl1,0.2206
+evaluation,study/l1/spend.json,comet-cl1s,0.3970
+evaluation,study/l1/spend.json,comet-sealed,2.8136
+evaluation,study/l1/spend.json,pilot-score-a2sb,1.0938
+evaluation,study/l1/spend.json,pilot-score-a2sd,0.3122
+evaluation,study/l1/spend.json,pilot-score-e9sb,2.6418
+evaluation,study/l1/spend.json,pilot-score-e9sd,0.0000
+evaluation,study/l1/spend.json,pilot-score-e9sd,0.0000
+evaluation,study/l1/spend.json,pilot-score-e9sd,0.0486
+evaluation,study/l1/spend.json,pilot-score-e9sd,0.2758
+evaluation,study/l1/spend.json,pilot-score-gmsb,4.7858
+evaluation,study/l1/spend.json,pilot-score-gmsd,0.7793
+evaluation,study/l1/spend.json,pilot-score-l1c,0.7916
+evaluation,study/l1/spend.json,pilot-score-l1f,0.5330
+evaluation,study/l1/spend.json,pilot-score-l1sb,1.1614
+evaluation,study/l1/spend.json,pilot-score-l1sc,0.8676
+evaluation,study/l1/spend.json,pilot-score-l1sc,1.1580
+evaluation,study/l1/spend.json,pilot-score-l1sc,1.1680
+evaluation,study/l1/spend.json,pilot-score-l1sd,0.4588
+evaluation,study/l1/spend.json,pilot-score-l1se,0.0966
+evaluation,study/l1/spend.json,pilot-score-l1se,0.2290
+evaluation,study/l1/spend.json,pilot-score-l1se,0.2902
+evaluation,study/l1/spend.json,pilot-score-l1se,0.5240
+evaluation,study/l1/spend.json,pilot-score-l1v,0.6758
+evaluation,study/l1/spend.json,pilot-score-qwsb,14.0878
+evaluation,study/l1/spend.json,pilot-score-qwsd,1.4296
+evaluation,study/l1/spend.json,pilot-score-s2sb,0.2102
+evaluation,study/l1/spend.json,pilot-score-s2sb,1.9098
+evaluation,study/l1/spend.json,pilot-score-s2sd,0.3146
+evaluation,study/l2/spend.json,comet-cl2d2,0.2636
+evaluation,study/l2/spend.json,pilot-score-l2d2c,0.7480
+evaluation,study/l2/spend.json,pilot-score-l2d2f,0.3808
+evaluation,study/l2/spend.json,pilot-score-l2d2v,0.6670
+evaluation,study/l2/spend.json,pilot-score-l2f,0.2740
+evaluation,study/mtga/pods/spend.json,pilot-score-mtga-rf,0.3366
+evaluation,study/mtga/pods/spend.json,pilot-score-mtga-rv,0.5168
+evaluation,study/mtga/pods/spend.json,pilot-score-mtga-sf,0.3600
+evaluation,study/mtga/pods/spend.json,pilot-score-mtga-sv,0.5904
+evaluation,study/pilot_score/spend.json,pilot-score-s1,0.1242
+evaluation,study/pilot_score/spend.json,pilot-score-s1,0.1582
+evaluation,study/pilot_score/spend.json,pilot-score-s1,0.6782
+evaluation,study/pilot_score/spend.json,pilot-score-s10,0.0760
+evaluation,study/pilot_score/spend.json,pilot-score-s10,0.5080
+evaluation,study/pilot_score/spend.json,pilot-score-s11,0.2988
+evaluation,study/pilot_score/spend.json,pilot-score-s12,0.1322
+evaluation,study/pilot_score/spend.json,pilot-score-s12,0.1972
+evaluation,study/pilot_score/spend.json,pilot-score-s12,0.7654
+evaluation,study/pilot_score/spend.json,pilot-score-s13,0.2928
+evaluation,study/pilot_score/spend.json,pilot-score-s13,1.1452
+evaluation,study/pilot_score/spend.json,pilot-score-s13,4.3228
+evaluation,study/pilot_score/spend.json,pilot-score-s13,4.3256
+evaluation,study/pilot_score/spend.json,pilot-score-s14,3.2104
+evaluation,study/pilot_score/spend.json,pilot-score-s15,2.1458
+evaluation,study/pilot_score/spend.json,pilot-score-s16,0.6426
+evaluation,study/pilot_score/spend.json,pilot-score-s17,0.6782
+evaluation,study/pilot_score/spend.json,pilot-score-s2,0.1594
+evaluation,study/pilot_score/spend.json,pilot-score-s2,0.5500
+evaluation,study/pilot_score/spend.json,pilot-score-s3,1.0846
+evaluation,study/pilot_score/spend.json,pilot-score-s4,0.9940
+evaluation,study/pilot_score/spend.json,pilot-score-s5,0.6736
+evaluation,study/pilot_score/spend.json,pilot-score-s6,0.0000
+evaluation,study/pilot_score/spend.json,pilot-score-s6,0.0000
+evaluation,study/pilot_score/spend.json,pilot-score-s6,1.4093
+evaluation,study/pilot_score/spend.json,pilot-score-s9,0.0560
+evaluation,study/pilot_score/spend.json,pilot-score-s9,0.5796
+evaluation,study/reward/spend.json,pilot-score-r2g,0.7058
+evaluation,study/reward/spend.json,pilot-score-r3g,1.1574
+evaluation,study/reward/spend.json,reward-r1,0.4402
+evaluation,study/reward/spend.json,reward-r2,0.2562
+evaluation,study/reward/spend.json,reward-r3,0.1958
+evaluation,study/spend.json,baselines-a0,0.0000
+evaluation,study/spend.json,baselines-a0,0.4434
+evaluation,study/spend.json,baselines-a1,0.2468
+evaluation,study/spend.json,baselines-a1,0.8620
+evaluation,study/spend.json,baselines-a1,0.9306
+evaluation,study/spend.json,baselines-a2,0.0000
+evaluation,study/spend.json,baselines-a2,0.0000
+evaluation,study/spend.json,baselines-a2,0.0000
+evaluation,study/spend.json,baselines-a2,0.0000
+evaluation,study/spend.json,baselines-a2,0.0000
+evaluation,study/spend.json,baselines-a2,0.1490
+evaluation,study/spend.json,baselines-a2,0.3848
+training,study/diag/spend.json,diag-d2-train,0.6792
+training,study/diag/spend.json,diag-d2-train,2.8364
+training,study/diag/spend.json,diag-d4-train,2.8669
+training,study/diag/spend.json,diag-d5-train,3.0632
+training,study/diag/spend.json,diag-d6-train,4.5156
+training,study/diag/spend.json,diag-d7-reh,1.2841
+training,study/diag/spend.json,diag-d7-train,10.0055
+training,study/diag/spend.json,diag-d8-train,6.1216
+training,study/diag/spend.json,diag-d9a-train,2.9840
+training,study/diag/spend.json,diag-d9b-train,2.8901
+training,study/feas/spend.json,feas-4500,0.0000
+training,study/feas/spend.json,feas-4500,0.0670
+training,study/feas/spend.json,feas-4500,0.0704
+training,study/feas/spend.json,feas-4500,0.0864
+training,study/feas/spend.json,feas-4500,0.3030
+training,study/feas/spend.json,feas-h100,0.7122
+training,study/feas/spend.json,feas-h100,2.4218
+training,study/l1/spend.json,l1-pod1,64.1927
+training,study/l1/spend.json,l1-reh1,0.2263
+training,study/l1/spend.json,l1-reh2,3.7236
+training,study/l1/spend.json,l1-reh3,2.4951
+training,study/l1/spend.json,l1-reh4,5.4487
+training,study/l2/spend.json,l2-pod1,7.1577
+training,study/l2/spend.json,l2-reh1,1.5679
+training,study/l2/spend.json,l2-reh2,0.7024
+training,study/l2/spend.json,l2-reh3,1.3739
+training,study/l2/spend.json,l2-reh4,2.2512
+training,study/l2/spend.json,l2-reh5,3.3459
+training,study/l2/spend.json,l2d-pod1,4.4495
+training,study/l2/spend.json,l2d-reh1,2.9977
+training,study/l2/spend.json,l2d-reh2,1.7692
+training,study/l2/spend.json,l2d-reh3,3.2622
+training,study/l2/spend.json,l2d2-pod1,6.4127
+training,study/mtga/pods/spend.json,mtga-reh,0.3219
+training,study/mtga/pods/spend.json,mtga-reh,0.7146
+training,study/mtga/pods/spend.json,mtga-reh,2.2316
+training,study/mtga/pods/spend.json,mtga-train,5.6436
+training,study/pilot/spend.json,pilot-pod1,7.1301
+training,study/pilot/spend.json,pilot-pod2,5.0290
+training,study/pilot/spend.json,pilot-pod3,6.4216
+training,study/pilot/spend.json,pilot-pod4,2.8742
+training,study/pilot/spend.json,pilot-pod5,2.8620
+training,study/pilot/spend.json,pilot-pod6,4.4107
+training,study/pilot/spend.json,pilot-pod7,4.5973
+training,study/pilot/spend.json,pilot-pod8,4.2924
+training,study/pilot/spend.json,pilot-pod9,4.3485
+training,study/s1/main/spend.json,s1-pod1,3.7912
+training,study/s1/main/spend.json,s1-pod2,42.1349
+training,study/s1/main/spend_rehearsal.json,s1-reh1,0.9346
+training,study/s1/main/spend_rehearsal.json,s1-reh2,1.1711
+training,study/s1/main/spend_rehearsal.json,s1-reh3,1.1726
+training,study/s1/main/spend_rehearsal.json,s1-reh4,1.1947
+training,study/s1/spend.json,s1-h100,1.3329
+training,study/s2/spend.json,s2-h100,1.2329
+data generation,results/diag/d8/teacher/spend.json,seed_translate_gen:run:d8_de:deepseek-v4.1-flash,0.3167
+data generation,results/diag/d8/teacher/spend.json,seed_translate_gen:run:d8_et:deepseek-v4.1-flash,0.3630
+data generation,results/diag/d8/teacher/spend.json,seed_translate_gen:run:d8_fi:deepseek-v4.1-flash,0.3649
+data generation,results/diag/d8/teacher/spend.json,seed_translate_gen:run:d8_lt:deepseek-v4.1-flash,0.3815
+data generation,results/diag/d8/teacher/spend.json,seed_translate_gen:run:d8_lv:deepseek-v4.1-flash,0.4165
+data generation,results/formatted-rows-gen/ledger-probe3/spend.json,formatted_rows_gen:probe:deepseek-v4.1-flash,0.6690
+data generation,results/formatted-rows-gen/ledger-recheck/spend.json,probe-deepseek-v4.1-flash,0.1443
+data generation,results/formatted-rows-gen/spend.json,probe-deepseek-v4.1-flash,0.7012
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1_core:deepseek-v4.1-flash,6.8223
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_bg:deepseek-v4.1-flash,0.4037
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_cs:deepseek-v4.1-flash,0.3416
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_da:deepseek-v4.1-flash,0.3333
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_el:deepseek-v4.1-flash,0.4841
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_es:deepseek-v4.1-flash,0.3007
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_fr:deepseek-v4.1-flash,0.3111
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_hr:deepseek-v4.1-flash,0.3560
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_hu:deepseek-v4.1-flash,0.3864
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_it:deepseek-v4.1-flash,0.3061
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_nl:deepseek-v4.1-flash,0.3211
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_pl:deepseek-v4.1-flash,0.3397
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_pt:deepseek-v4.1-flash,0.3354
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_ro:deepseek-v4.1-flash,0.3555
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_sk:deepseek-v4.1-flash,0.3611
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_sl:deepseek-v4.1-flash,0.3922
+data generation,results/l1/teacher/spend.json,seed_translate_gen:run:l1fwd_sv:deepseek-v4.1-flash,0.3288
+data generation,results/seed-translate-gen/probe-ledger/spend.json,seed_translate_gen:probe:deepseek-v4.1-flash,0.0301
+data generation,results/synth-targets/spend.json,continuation-deepseek-v4.1-flash,0.1790
+data generation,results/synth-targets/spend.json,deepseek-v4.1-flash,1.9908
+data generation,results/synth-targets/spend.json,probe-deepseek-v4.1-flash,0.0159
+data generation,results/teacher-bakeoff/_attempt1_thinking_on/spend.json,deepseek-v4.1-flash,0.0839
+data generation,results/teacher-bakeoff/d8-fi-de/spend.json,deepseek-v4.1-flash,0.4019
+data generation,results/teacher-bakeoff/spend.json,deepseek-v4.1-flash,1.2114
+data generation,results/teacher-bakeoff/spend.json,qwen3.8-27b,1.2492
+evaluation,results/teacher-generation/spend.json,dsynth_gen:gate:mistral-large-4,1.6585
+evaluation,results/teacher-generation/spend.json,dsynth_gen:gate_failed:mistral-large-4,0.5091
+evaluation,results/teacher-generation/spend.json,dsynth_gen:run:mistral-large-4,14.7533
+evaluation,results/teacher-generation/spend.json,dsynth_gen:run_failed:mistral-large-4,1.5242
+data generation,results/teacher-generation/spend.json,formatted_rows_gen:run:deepseek-v4.1-flash,44.2233
+data generation,results/teacher-generation/spend.json,seed_translate_gen:run:conversational:deepseek-v4.1-flash,0.7062
+data generation,results/teacher-generation/spend.json,seed_translate_gen:run:thin:deepseek-v4.1-flash,2.2055
+data generation,results/teacher-generation/spend.json,seed_translate_gen:run:web:deepseek-v4.1-flash,2.6293
+data generation,study/l2/spend.json,l2-qe,0.0000
+data generation,study/l2/spend.json,l2-qe,0.0906
+data generation,study/l2/spend.json,l2-qe,0.5746
+data generation,study/l2/spend.json,pilot-score-l2ga,0.0000
+data generation,study/l2/spend.json,pilot-score-l2ga,0.5788
+data generation,study/l2/spend.json,pilot-score-l2gb,0.0000
+data generation,study/l2/spend.json,pilot-score-l2gb,0.0000
+data generation,study/l2/spend.json,pilot-score-l2gb,0.0000
+data generation,study/l2/spend.json,pilot-score-l2gb,0.0000
+data generation,study/l2/spend.json,pilot-score-l2gb,0.0000
+data generation,study/l2/spend.json,pilot-score-l2gb,0.6884
+data generation,study/l2/spend.json,teacher-l2,2.4764
+data generation,study/l2/spend.json,teacher-l2-replay,0.2462
+data generation,study/l2/spend.json,teacher-l2-smoke,0.0020
+data generation,study/l2/spend.json,teacher-l2-smoke-v2,0.0023
+data generation,study/l2/spend.json,teacher-l2-vb,0.6138
+data generation,study/mtga/spend.json,seed_translate_gen:run:bt_ga:deepseek-v4.1-flash,0.3505
+data generation,study/mtga/spend.json,seed_translate_gen:run:bt_mt:deepseek-v4.1-flash,0.3790
+data generation,study/mtga/spend.json,seed_translate_gen:run:fwd_ga:deepseek-v4.1-flash,0.6101
+data generation,study/mtga/spend.json,seed_translate_gen:run:fwd_mt:deepseek-v4.1-flash,0.6097
+data generation,study/mtga/spend.json,seed_translate_gen:run:step1_ga:deepseek-v4.1-flash,0.0581
+data generation,study/mtga/spend.json,seed_translate_gen:run:step1_mt:deepseek-v4.1-flash,0.0575
+judges,study/l2/spend.json,judge-l2,0.2200
+judges,study/l2/spend.json,judge-l2-recheck,2.5333
+judges,study/l2/spend.json,judge-l2-run,6.4029
+judges,study/l2/spend.json,judge-l2-vb,1.0935
+judges,study/reward/spend.json,judge,4.3551
+judges,study/reward/spend.json,judge-r2,2.6827
+judges,study/reward/spend.json,judge-r3,2.5333
+evaluation,study/l2/spend.json,pilot-score-l2d2sb,1.1588
+evaluation,study/l2/spend.json,pilot-score-l2d2sc,1.3316
+evaluation,study/l2/spend.json,pilot-score-l2d2se,0.3722
+evaluation,study/l2/spend.json,pilot-score-l2d2sd,0.0000
+evaluation,study/l2/spend.json,pilot-score-l2d2sd,0.0000
+evaluation,study/l2/spend.json,pilot-score-l2d2sd,0.0000
+evaluation,study/l2/spend.json,pilot-score-l2d2sd,0.4744
+evaluation,study/l2/spend.json,comet-cl2d2s,0.5664

@@ -1,0 +1,23 @@
+{
+  "entry": 193,
+  "kept_items": 4538,
+  "reference_csv": "results/sealed/vs-qwen-gemma/langid/cld2_references_B.csv",
+  "gate": {
+    "S2": {
+      "reproduced": true,
+      "excess_off_vs_reference": 0.0039950203712086916
+    },
+    "QW27": {
+      "reproduced": true,
+      "excess_off_vs_reference": 0.004304616957237776
+    }
+  },
+  "systems": {
+    "TP2B": {
+      "off_target_labelled": 0.01807478813977836,
+      "excess_off_vs_reference": 0.00410880429844142,
+      "unscored_share": 0.14189578601213682,
+      "worst_case_paired": 0.03517306844763874
+    }
+  }
+}

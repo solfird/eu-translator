@@ -1,0 +1,131 @@
+{
+  "direction": "en-ga",
+  "entry": 180,
+  "items_in_file": 4557,
+  "items_kept": 4538,
+  "leave_out_sha256": "2b695188b2a90c7da29f9ee7c4fb97a9d5de5bae5480895a3b9b5f8cfa9d7649",
+  "paired": {
+    "NG13": {
+      "l2d2_minus_comparator": 1.0682867662148539,
+      "lower": 0.3713790162477423,
+      "upper": 1.771158352122959
+    },
+    "NG33": {
+      "l2d2_minus_comparator": -1.3331342841528766,
+      "lower": -1.9345762226351795,
+      "upper": -0.7171226399330756
+    }
+  },
+  "rehearsal": false,
+  "reproduction": {
+    "compared": "equal to results/l2/sealed-cmp-read-l2d2/paired.csv and results/l2/sealed-read-l2d2/per_direction.csv",
+    "l2d2_en_ga": 67.9344950790326,
+    "l2d2_minus_e9_en_ga": [
+      1.7156880133206016,
+      1.2064846077111793,
+      2.1906663431282833
+    ],
+    "rehearsal": false
+  },
+  "resamples": 2000,
+  "seed": 20261123,
+  "set": "B",
+  "systems": {
+    "L2D2": {
+      "acts": 314,
+      "chrf": 67.9344950790326,
+      "copied": 21,
+      "cut": 19,
+      "empty": 0,
+      "failed": 0,
+      "input_over_512": "",
+      "items": 4538,
+      "label": "final model (L2-DPO2, stack 02133dfd)",
+      "lower": 67.13361769266035,
+      "marker": {},
+      "rows_sha256": "6b6433ef28569dae7cbad219b7ccc33e1af6ac9b9df3a55d6ad98aa9375804ea",
+      "upper": 68.7087577294168
+    },
+    "NG13": {
+      "acts": 314,
+      "chrf": 66.86620831281775,
+      "copied": 17,
+      "cut": 7,
+      "empty": 0,
+      "failed": 0,
+      "input_over_512": "0",
+      "items": 4538,
+      "label": "NLLB-200-distilled-1.3B",
+      "lower": 65.95779766947439,
+      "marker": {
+        "device_dtype": "torch.float16",
+        "dtype": "float16",
+        "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+        "image_digest": "sha256:91ee972ab751fb7180bc71c175865e36b091686600dca783d52b2511399810b3",
+        "label": "NLLB-200-distilled-1.3B",
+        "length_penalty": "1.0",
+        "limit": "",
+        "longest_source_tokens": "337",
+        "max_source_tokens": "512",
+        "n_directions": "1",
+        "n_failed": "0",
+        "n_input_over_512": "0",
+        "n_rows": "4557",
+        "n_truncated": "7",
+        "num_beams": "4",
+        "revision": "7be3e24664b38ce1cac29b8aeed6911aa0cf0576",
+        "seconds": "557.0",
+        "set": "B",
+        "set_sha256": "d2b00046118fd0c7646bbbee9340e8fd1c8375044df527831bc645024ebcc5e8",
+        "src": "eng_Latn",
+        "system": "NG13",
+        "tgt": "gle_Latn",
+        "torch": "2.14.0+cu130",
+        "transformers": "5.20.2"
+      },
+      "rows_sha256": "2b1a3ccbfb3d4477355ede6aa04dc555427a7c77c86113f9bc9e3ec199b0a5a5",
+      "upper": 67.76495482125652
+    },
+    "NG33": {
+      "acts": 314,
+      "chrf": 69.26762936318548,
+      "copied": 8,
+      "cut": 2,
+      "empty": 0,
+      "failed": 0,
+      "input_over_512": "0",
+      "items": 4538,
+      "label": "NLLB-200-3.3B",
+      "lower": 68.4552886079241,
+      "marker": {
+        "device_dtype": "torch.float16",
+        "dtype": "float16",
+        "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+        "image_digest": "sha256:91ee972ab751fb7180bc71c175865e36b091686600dca783d52b2511399810b3",
+        "label": "NLLB-200-3.3B",
+        "length_penalty": "1.0",
+        "limit": "",
+        "longest_source_tokens": "337",
+        "max_source_tokens": "512",
+        "n_directions": "1",
+        "n_failed": "0",
+        "n_input_over_512": "0",
+        "n_rows": "4557",
+        "n_truncated": "2",
+        "num_beams": "4",
+        "revision": "1a07f7d195896b2114afcb79b7b57ab512e7b43e",
+        "seconds": "1017.9",
+        "set": "B",
+        "set_sha256": "d2b00046118fd0c7646bbbee9340e8fd1c8375044df527831bc645024ebcc5e8",
+        "src": "eng_Latn",
+        "system": "NG33",
+        "tgt": "gle_Latn",
+        "torch": "2.14.0+cu130",
+        "transformers": "5.20.2"
+      },
+      "rows_sha256": "a5fc71aee815b9740ce5e4600ba26a752a2002f16948fef73abccb80977ce1bd",
+      "upper": 70.11736654384366
+    }
+  },
+  "unit": "act"
+}

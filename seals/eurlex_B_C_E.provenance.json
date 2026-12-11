@@ -1,0 +1,150 @@
+{
+  "act_audit": {
+    "acts_audited": 1046,
+    "acts_sha256": "65faf2a67875074feb3c3c12b95adc1374acd7b649cf527ceaa90519d4b0424e",
+    "report_sha256": "040125dc4a9d7b53f633df69daaf350a4b51265eab63b211429118d50348fb18",
+    "rows_audited": 584585,
+    "rows_hit": 0,
+    "scope": "qualifying",
+    "window_words": 8
+  },
+  "builder_manifest_sha256": "62975694d89890db7c19464eb2aab6b39a7b242ad4fb0fb28ba979138db5f96b",
+  "earlier_reads": [
+    "The set builder drew these sets on 2026-12-02 at the shares B 30, C 34, E 3 percent from the 1,046 qualifying acts less the frozen V acts: it read the act files and printed counts per set, per language, per month and per act type (no item text printed).",
+    "Two dry runs of the same draw read only act ids and language keys to count acts per language; they wrote nothing into the processed data.",
+    "The pool v2 build of 2026-11-29 wrote B, C and E at the old shares (B 335, C 261, E 105 acts); those files were never scored by any model output; the acts of the sealed sets are a new draw from the same pool.",
+    "The power analysis (<working repository file> and <working repository file>) used counts of acts and items per language and the measured spread of V-B and V-C; it read no text of B, C or E.",
+    "Item 113(a) act audit read the full text of all 1,046 qualifying acts, including the acts of B, C and E, to count 8-word windows of the training rows; it printed counts and row ids only.",
+    "The window and near-duplicate audit of the whole training mix (584,585 rows, 8 chunks) read the text of B, C and E items to find hits; the author looked at the English text of one hit block of B (32026D1718:48) and one of C (32026R1022:86) to read the cause. 35 blocks have a hit; they are in the leave-out list.",
+    "No model output of any system exists on B, C or E; nothing has been scored on them."
+  ],
+  "freeze_file_sha256": "437e5397460dbed4b35a6c5250bdd782394529cb154b67ab54f328dde152b246",
+  "leave_out": {
+    "B": [
+      "B:32026D1138:41",
+      "B:32026D1718:48",
+      "B:32026D1726:113",
+      "B:32026D1836:0",
+      "B:32026D1948:61",
+      "B:32026D1948:64",
+      "B:32026D2360:46",
+      "B:32026D2364:41",
+      "B:32026D2405:9",
+      "B:32026R0785:117",
+      "B:32026R0785:55",
+      "B:32026R0788:34",
+      "B:32026R0788:89",
+      "B:32026R1026:105",
+      "B:32026R1168:54",
+      "B:32026R1803:41",
+      "B:32026R1842:72",
+      "B:32026R2342:38",
+      "B:32026R2523:106"
+    ],
+    "C": [
+      "C:32026D1105:65",
+      "C:32026D1345:27",
+      "C:32026D1715:24",
+      "C:32026D1819:102",
+      "C:32026D1934:49",
+      "C:32026D2251:49",
+      "C:32026D2368:34",
+      "C:32026D2369:40",
+      "C:32026R1022:86",
+      "C:32026R1037:46",
+      "C:32026R1047:407",
+      "C:32026R1073:400",
+      "C:32026R1304:48",
+      "C:32026R2403:46"
+    ],
+    "E": [
+      "E:32026D1334:53",
+      "E:32026R2031:76"
+    ]
+  },
+  "leave_out_file_sha256": "2b695188b2a90c7da29f9ee7c4fb97a9d5de5bae5480895a3b9b5f8cfa9d7649",
+  "mix_sha256": "7c3118b073c08d269f86189afe2d0ebe3caff50fe6c7442b4e495b786843c423",
+  "pool_sha256": "4dedfdbae86e5bb56ec76fb5319074fa610088ecf1d499ac681f5a20d772a7c6",
+  "qualifying_acts": 1046,
+  "seal_manifest_sha256": "3f18e78c591eea1e7ec0e354286b74b4053179a54aef38a3238796c09c90c7a9",
+  "sealed_on": "2026-12-02",
+  "seed": 20261123,
+  "set_counts": {
+    "B": {
+      "acts": 314,
+      "acts_without_items": 0,
+      "candidates_before_cap": 16364,
+      "file": "B.jsonl",
+      "format": "text",
+      "items": 4557,
+      "percent": 30,
+      "sha256": "d2b00046118fd0c7646bbbee9340e8fd1c8375044df527831bc645024ebcc5e8"
+    },
+    "C": {
+      "acts": 356,
+      "acts_without_items": 21,
+      "candidates_before_cap": 7151,
+      "file": "C.jsonl",
+      "format": "xhtml",
+      "items": 2101,
+      "percent": 34,
+      "sha256": "9f3884df3393e9f201822de0eaa7b3b5b2a07d4f38573f68f5ea05f963cf5ca9"
+    },
+    "E": {
+      "acts": 31,
+      "acts_without_items": 0,
+      "candidates_before_cap": 2361,
+      "file": "E.jsonl",
+      "format": "text",
+      "items": 431,
+      "percent": 3,
+      "sha256": "d20b470b89353af7f1db53e40f95c6c970600e407517acd0c5862c16117e6a07"
+    }
+  },
+  "v_files_in_freeze": {
+    "V-B": "43108525e91ad1bc0eea953b568988a6f14819f803aec11bf67072bcf76d7101",
+    "V-C": "605a54e40a4d176b78ca7a8e4da5979dad7720c7af942971ff6b410915b7668f"
+  },
+  "window_audit_reports": [
+    {
+      "hits": 88,
+      "name": "audit_chunk_00",
+      "sha256": "47067c19443b206a938b4d198976ef740ba29bfc470ea1c26b7f258eace8b433"
+    },
+    {
+      "hits": 70,
+      "name": "audit_chunk_01",
+      "sha256": "bc0bb7d3931471352e0ec12b257171d3cdab82bbdb7f9f6e44a7866796728f20"
+    },
+    {
+      "hits": 140,
+      "name": "audit_chunk_02",
+      "sha256": "9f342f4437901c148a1b838204866535d682909983e96f931dceecb556806f3e"
+    },
+    {
+      "hits": 205,
+      "name": "audit_chunk_03",
+      "sha256": "686a36f87e0447ae2bb8e5fd495a0f79cc471c4986707cdb324e83cd010ba683"
+    },
+    {
+      "hits": 155,
+      "name": "audit_chunk_04",
+      "sha256": "4825ada4f441b2ee0e6ca41b27563dfb0b17cbd36f797ccfd7ab10c5bc8e12dc"
+    },
+    {
+      "hits": 273,
+      "name": "audit_chunk_05",
+      "sha256": "005359832cbbbd9479c62eabf17bac353522bf3d2fadc92325bc6edff8d60de3"
+    },
+    {
+      "hits": 26,
+      "name": "audit_chunk_06",
+      "sha256": "c1056c0f39aa35c9bb3fd8d903919fa0c65bceb10bdf7ee90ba6863549f91233"
+    },
+    {
+      "hits": 160,
+      "name": "audit_chunk_07",
+      "sha256": "53fbd8775ccd5742e67bcd8c084442b5bbd05188591551326413abf7e5c76f69"
+    }
+  ]
+}

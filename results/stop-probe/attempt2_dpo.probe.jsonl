@@ -1,0 +1,4 @@
+{"event": "probe", "fail_count": 12, "mean_p_end": 0.9773064544094276, "n": 1000, "step": 0, "stop": null}
+{"event": "probe", "fail_count": 20, "mean_p_end": 0.9587700029073773, "n": 1000, "step": 100, "stop": null}
+{"event": "probe", "fail_count": 47, "mean_p_end": 0.8406949703704377, "n": 1000, "step": 200, "stop": "probe_fail: 47 rows fail to stop at step 200, L1 had 12 at step 0 (more than 20 extra)"}
+{"event": "stop", "message": "probe_fail: 47 rows fail to stop at step 200, L1 had 12 at step 0 (more than 20 extra)", "reason": "probe", "step": 200}

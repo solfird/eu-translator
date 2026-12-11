@@ -1,0 +1,19 @@
+{
+  "sets": [
+    {
+      "lines": 6566,
+      "name": "D-real",
+      "path": "D-real.jsonl",
+      "selection_seed": 20261123,
+      "sha256": "55d7f7efbd070138eb7560d27ae2ca6e062c9cf24dbb7fef4ddb5a3879cd7a20"
+    },
+    {
+      "lines": 22885,
+      "name": "D-synth",
+      "path": "D-synth.jsonl",
+      "selection_seed": 20261123,
+      "sha256": "86ff38e526deb1600b6fb719125bfab12e7be157b63d425f31eee9134941d596"
+    }
+  ],
+  "version": 1
+}

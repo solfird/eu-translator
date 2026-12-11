@@ -1,0 +1,15 @@
+comparator,set,direction,l2d2_minus_comparator,lower,upper,unit
+TP2B,B,en-cs,0.0310,-0.4488,0.4705,act
+TP2B,B,en-da,-0.9587,-1.3379,-0.5608,act
+TP2B,B,en-de,2.2612,1.9462,2.5761,act
+TP2B,B,en-es,2.0016,1.7099,2.2993,act
+TP2B,B,en-fi,-1.8143,-2.2218,-1.4359,act
+TP2B,B,en-fr,-0.6325,-0.9782,-0.2681,act
+TP2B,B,en-hu,-3.3139,-3.7909,-2.8661,act
+TP2B,B,en-it,1.1419,0.8591,1.4326,act
+TP2B,B,en-nl,0.9437,0.5777,1.2716,act
+TP2B,B,en-pl,-0.7712,-1.4553,-0.2039,act
+TP2B,B,en-pt,2.2664,1.9968,2.5311,act
+TP2B,B,en-ro,-0.1532,-0.4159,0.0994,act
+TP2B,B,en-sv,-0.7106,-1.2791,-0.2445,act
+TP2B,B,pooled (mean of 13),0.0224,-0.2173,0.2215,act

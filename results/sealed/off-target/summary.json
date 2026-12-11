@@ -1,0 +1,41 @@
+{
+  "entry": 192,
+  "kept_items": 4538,
+  "reference_csv": "results/sealed/vs-qwen-gemma/langid/cld2_references_B.csv",
+  "gate": {
+    "S2": {
+      "reproduced": true,
+      "excess_off_vs_reference": 0.0039950203712086916
+    },
+    "QW27": {
+      "reproduced": true,
+      "excess_off_vs_reference": 0.004304616957237776
+    }
+  },
+  "systems": {
+    "NG13": {
+      "off_target_labelled": 0.02433965029367665,
+      "excess_off_vs_reference": 0.005219665625739828,
+      "unscored_share": 0.15014275585873876,
+      "worst_case_paired": 0.03437637725870427
+    },
+    "A2V": {
+      "off_target_labelled": 0.021585246588739348,
+      "excess_off_vs_reference": 0.0051692823545848275,
+      "unscored_share": 0.13963458610465582,
+      "worst_case_paired": 0.03339610545716804
+    },
+    "EU17": {
+      "off_target_labelled": 0.020142600455497442,
+      "excess_off_vs_reference": 0.0075649198301612555,
+      "unscored_share": 0.1628470691934773,
+      "worst_case_paired": 0.05189989844214076
+    },
+    "EU9B": {
+      "off_target_labelled": 0.021975028376844494,
+      "excess_off_vs_reference": 0.005323496027241771,
+      "unscored_share": 0.1559200567191063,
+      "worst_case_paired": 0.041485427405292506
+    }
+  }
+}

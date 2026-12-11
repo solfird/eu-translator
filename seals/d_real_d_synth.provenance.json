@@ -1,0 +1,1407 @@
+{
+  "audits": {
+    "L1": {
+      "eval_sets": {
+        "D-real": {
+          "records": 6566,
+          "sha256": "55d7f7efbd070138eb7560d27ae2ca6e062c9cf24dbb7fef4ddb5a3879cd7a20"
+        },
+        "D-synth": {
+          "records": 22885,
+          "sha256": "86ff38e526deb1600b6fb719125bfab12e7be157b63d425f31eee9134941d596"
+        }
+      },
+      "hit_eval_ids": {
+        "D-real": [],
+        "D-synth": [
+          "dsynth:L0024:el",
+          "dsynth:L0032:fr",
+          "dsynth:L0078:bg",
+          "dsynth:L0082:bg",
+          "dsynth:L0082:cs",
+          "dsynth:L0082:da",
+          "dsynth:L0082:de",
+          "dsynth:L0082:el",
+          "dsynth:L0082:es",
+          "dsynth:L0082:et",
+          "dsynth:L0082:fi",
+          "dsynth:L0082:fr",
+          "dsynth:L0082:ga",
+          "dsynth:L0082:hr",
+          "dsynth:L0082:hu",
+          "dsynth:L0082:it",
+          "dsynth:L0082:lt",
+          "dsynth:L0082:lv",
+          "dsynth:L0082:mt",
+          "dsynth:L0082:nl",
+          "dsynth:L0082:pl",
+          "dsynth:L0082:pt",
+          "dsynth:L0082:ro",
+          "dsynth:L0082:sk",
+          "dsynth:L0082:sl",
+          "dsynth:L0082:sv",
+          "dsynth:L0095:ga",
+          "dsynth:L0160:bg",
+          "dsynth:L0160:ro",
+          "dsynth:L0202:ga",
+          "dsynth:L0283:fr",
+          "dsynth:L0299:fr",
+          "dsynth:L0348:ro",
+          "dsynth:L0358:es",
+          "dsynth:L0409:bg",
+          "dsynth:L0420:bg",
+          "dsynth:L0445:bg",
+          "dsynth:L0445:cs",
+          "dsynth:L0445:da",
+          "dsynth:L0445:de",
+          "dsynth:L0445:el",
+          "dsynth:L0445:es",
+          "dsynth:L0445:et",
+          "dsynth:L0445:fi",
+          "dsynth:L0445:fr",
+          "dsynth:L0445:ga",
+          "dsynth:L0445:hr",
+          "dsynth:L0445:hu",
+          "dsynth:L0445:it",
+          "dsynth:L0445:lt",
+          "dsynth:L0445:lv",
+          "dsynth:L0445:mt",
+          "dsynth:L0445:nl",
+          "dsynth:L0445:pl",
+          "dsynth:L0445:pt",
+          "dsynth:L0445:ro",
+          "dsynth:L0445:sk",
+          "dsynth:L0445:sl",
+          "dsynth:L0445:sv",
+          "dsynth:L0455:bg",
+          "dsynth:L0455:cs",
+          "dsynth:L0455:da",
+          "dsynth:L0455:de",
+          "dsynth:L0455:el",
+          "dsynth:L0455:es",
+          "dsynth:L0455:et",
+          "dsynth:L0455:fi",
+          "dsynth:L0455:fr",
+          "dsynth:L0455:ga",
+          "dsynth:L0455:hr",
+          "dsynth:L0455:hu",
+          "dsynth:L0455:it",
+          "dsynth:L0455:lt",
+          "dsynth:L0455:lv",
+          "dsynth:L0455:mt",
+          "dsynth:L0455:nl",
+          "dsynth:L0455:pl",
+          "dsynth:L0455:pt",
+          "dsynth:L0455:ro",
+          "dsynth:L0455:sk",
+          "dsynth:L0455:sl",
+          "dsynth:L0455:sv",
+          "dsynth:L0547:bg",
+          "dsynth:L0547:cs",
+          "dsynth:L0547:da",
+          "dsynth:L0547:de",
+          "dsynth:L0547:el",
+          "dsynth:L0547:es",
+          "dsynth:L0547:et",
+          "dsynth:L0547:fi",
+          "dsynth:L0547:fr",
+          "dsynth:L0547:ga",
+          "dsynth:L0547:hr",
+          "dsynth:L0547:hu",
+          "dsynth:L0547:it",
+          "dsynth:L0547:lt",
+          "dsynth:L0547:lv",
+          "dsynth:L0547:mt",
+          "dsynth:L0547:nl",
+          "dsynth:L0547:pl",
+          "dsynth:L0547:pt",
+          "dsynth:L0547:ro",
+          "dsynth:L0547:sk",
+          "dsynth:L0547:sl",
+          "dsynth:L0547:sv",
+          "dsynth:L0590:ga",
+          "dsynth:L0637:bg",
+          "dsynth:L0637:cs",
+          "dsynth:L0637:da",
+          "dsynth:L0637:de",
+          "dsynth:L0637:el",
+          "dsynth:L0637:es",
+          "dsynth:L0637:et",
+          "dsynth:L0637:fi",
+          "dsynth:L0637:fr",
+          "dsynth:L0637:ga",
+          "dsynth:L0637:hr",
+          "dsynth:L0637:hu",
+          "dsynth:L0637:it",
+          "dsynth:L0637:lt",
+          "dsynth:L0637:lv",
+          "dsynth:L0637:mt",
+          "dsynth:L0637:nl",
+          "dsynth:L0637:pl",
+          "dsynth:L0637:pt",
+          "dsynth:L0637:ro",
+          "dsynth:L0637:sk",
+          "dsynth:L0637:sl",
+          "dsynth:L0637:sv",
+          "dsynth:L0713:fr",
+          "dsynth:L0738:fr",
+          "dsynth:L0742:bg",
+          "dsynth:L0742:cs",
+          "dsynth:L0742:da",
+          "dsynth:L0742:de",
+          "dsynth:L0742:el",
+          "dsynth:L0742:es",
+          "dsynth:L0742:et",
+          "dsynth:L0742:fi",
+          "dsynth:L0742:fr",
+          "dsynth:L0742:ga",
+          "dsynth:L0742:hr",
+          "dsynth:L0742:hu",
+          "dsynth:L0742:it",
+          "dsynth:L0742:lt",
+          "dsynth:L0742:lv",
+          "dsynth:L0742:mt",
+          "dsynth:L0742:nl",
+          "dsynth:L0742:pl",
+          "dsynth:L0742:pt",
+          "dsynth:L0742:ro",
+          "dsynth:L0742:sk",
+          "dsynth:L0742:sl",
+          "dsynth:L0742:sv",
+          "dsynth:L0821:fr",
+          "dsynth:L0852:ro",
+          "dsynth:L0936:bg",
+          "dsynth:L0936:cs",
+          "dsynth:L0936:da",
+          "dsynth:L0936:de",
+          "dsynth:L0936:el",
+          "dsynth:L0936:es",
+          "dsynth:L0936:et",
+          "dsynth:L0936:fi",
+          "dsynth:L0936:fr",
+          "dsynth:L0936:ga",
+          "dsynth:L0936:hr",
+          "dsynth:L0936:hu",
+          "dsynth:L0936:it",
+          "dsynth:L0936:lt",
+          "dsynth:L0936:lv",
+          "dsynth:L0936:mt",
+          "dsynth:L0936:nl",
+          "dsynth:L0936:pl",
+          "dsynth:L0936:pt",
+          "dsynth:L0936:ro",
+          "dsynth:L0936:sk",
+          "dsynth:L0936:sl",
+          "dsynth:L0936:sv",
+          "dsynth:L0949:bg",
+          "dsynth:L0989:ga"
+        ]
+      },
+      "hit_train_ids": [
+        "dgt-tm-v2021:en-es:1922451",
+        "elrc_admin:ELRC-84-Dutch_Government.en-nl:6187",
+        "fmt-faq-long-ro-00005",
+        "fmt-html_snippet-long-bg-00003",
+        "fmt-html_snippet-long-bg-00014",
+        "fmt-html_snippet-long-ga-00003",
+        "fmt-html_snippet-long-pt-00007",
+        "fmt-list-long-es-00019",
+        "fmt-list-long-et-00069",
+        "fmt-list-long-fr-00006",
+        "fmt-list-long-ro-00003",
+        "fmt-list-long-ro-00052",
+        "fmt-list-long-ro-00080",
+        "fmt-list-medium-ro-00110",
+        "fmt-table-long-fr-00041",
+        "fmt-table-long-fr-00052",
+        "fmt-table-long-ro-00030",
+        "fmt-table-long-ro-00116",
+        "fmt-ui_string-short-es-00037",
+        "globalvoices:en-fr:33802",
+        "l1core:ga:en-xx:8c14c2dbbcab8bbd",
+        "mtga:fwd_ga:ga:053792c795534dd1",
+        "mtga:l1fwd_el:el:fa074176ca441a36",
+        "mtga:l1fwd_fr:fr:062e922001ed7ffd",
+        "mtga:l1fwd_fr:fr:6e0ada3ec7c3b4c8",
+        "paracrawl-v9-head100mib:en-ro:548179",
+        "seedtr:conversational:fr:3a9da9d79d003936",
+        "seedtr:thin:ga:db933a2d7eb518ec"
+      ],
+      "n_hits": 212,
+      "n_near_duplicates": 1,
+      "n_window_matches": 211,
+      "piece_reports": {
+        "piece_00": "518eac12fe34603437236422469e3a51110cd0a8017524097ec92f4350b6aed7",
+        "piece_01": "7e51b2da9fcc55f06a06d8801df931f613ffd19f474c22b0c88c7ce37672d3cd",
+        "piece_02": "336651310d6ff1d0209adf1d1d63fa78862da295a206b534c71e2dfedf49f7db",
+        "piece_03": "ae94ad2845169005bc7c6e912055cbc96a9252ca573097d594d812cfce50b895",
+        "piece_04": "d7836d717e026195fb6e258182352c55db952a5cbf85782ca5b8de3ac119e4b6",
+        "piece_05": "d03d832a44cb212471b72501c59d84d7986d248bcb8b362dda04802e63552acb",
+        "piece_06": "992e0e65c6d7dfeef90342356c7b6b593506409388440f86b46652ce334aaa44",
+        "piece_07": "f0adfa6684ffd5a10c735783c4cbb5744fd64986444f9750ca1e435787d82712"
+      },
+      "rows_audited": 839284,
+      "rows_in_file": 840284,
+      "training_file_full_sha256": "b2ab38775f1277b7d295858e9d2bab9108edfbc8f344422b26f75547646279d8",
+      "training_file_sha256": "b235bcf2dd41de9ce6642c1bc3fa91918dfbb1e2c3eec392fec0343be6c55434"
+    },
+    "S2": {
+      "eval_sets": {
+        "D-real": {
+          "records": 6566,
+          "sha256": "55d7f7efbd070138eb7560d27ae2ca6e062c9cf24dbb7fef4ddb5a3879cd7a20"
+        },
+        "D-synth": {
+          "records": 22885,
+          "sha256": "86ff38e526deb1600b6fb719125bfab12e7be157b63d425f31eee9134941d596"
+        }
+      },
+      "hit_eval_ids": {
+        "D-real": [],
+        "D-synth": [
+          "dsynth:L0032:fr",
+          "dsynth:L0078:bg",
+          "dsynth:L0082:bg",
+          "dsynth:L0082:cs",
+          "dsynth:L0082:da",
+          "dsynth:L0082:de",
+          "dsynth:L0082:el",
+          "dsynth:L0082:es",
+          "dsynth:L0082:et",
+          "dsynth:L0082:fi",
+          "dsynth:L0082:fr",
+          "dsynth:L0082:ga",
+          "dsynth:L0082:hr",
+          "dsynth:L0082:hu",
+          "dsynth:L0082:it",
+          "dsynth:L0082:lt",
+          "dsynth:L0082:lv",
+          "dsynth:L0082:mt",
+          "dsynth:L0082:nl",
+          "dsynth:L0082:pl",
+          "dsynth:L0082:pt",
+          "dsynth:L0082:ro",
+          "dsynth:L0082:sk",
+          "dsynth:L0082:sl",
+          "dsynth:L0082:sv",
+          "dsynth:L0095:ga",
+          "dsynth:L0160:bg",
+          "dsynth:L0160:ro",
+          "dsynth:L0283:fr",
+          "dsynth:L0299:fr",
+          "dsynth:L0348:ro",
+          "dsynth:L0358:es",
+          "dsynth:L0409:bg",
+          "dsynth:L0420:bg",
+          "dsynth:L0445:bg",
+          "dsynth:L0445:cs",
+          "dsynth:L0445:da",
+          "dsynth:L0445:de",
+          "dsynth:L0445:el",
+          "dsynth:L0445:es",
+          "dsynth:L0445:et",
+          "dsynth:L0445:fi",
+          "dsynth:L0445:fr",
+          "dsynth:L0445:ga",
+          "dsynth:L0445:hr",
+          "dsynth:L0445:hu",
+          "dsynth:L0445:it",
+          "dsynth:L0445:lt",
+          "dsynth:L0445:lv",
+          "dsynth:L0445:mt",
+          "dsynth:L0445:nl",
+          "dsynth:L0445:pl",
+          "dsynth:L0445:pt",
+          "dsynth:L0445:ro",
+          "dsynth:L0445:sk",
+          "dsynth:L0445:sl",
+          "dsynth:L0445:sv",
+          "dsynth:L0455:bg",
+          "dsynth:L0455:cs",
+          "dsynth:L0455:da",
+          "dsynth:L0455:de",
+          "dsynth:L0455:el",
+          "dsynth:L0455:es",
+          "dsynth:L0455:et",
+          "dsynth:L0455:fi",
+          "dsynth:L0455:fr",
+          "dsynth:L0455:ga",
+          "dsynth:L0455:hr",
+          "dsynth:L0455:hu",
+          "dsynth:L0455:it",
+          "dsynth:L0455:lt",
+          "dsynth:L0455:lv",
+          "dsynth:L0455:mt",
+          "dsynth:L0455:nl",
+          "dsynth:L0455:pl",
+          "dsynth:L0455:pt",
+          "dsynth:L0455:ro",
+          "dsynth:L0455:sk",
+          "dsynth:L0455:sl",
+          "dsynth:L0455:sv",
+          "dsynth:L0547:bg",
+          "dsynth:L0547:cs",
+          "dsynth:L0547:da",
+          "dsynth:L0547:de",
+          "dsynth:L0547:el",
+          "dsynth:L0547:es",
+          "dsynth:L0547:et",
+          "dsynth:L0547:fi",
+          "dsynth:L0547:fr",
+          "dsynth:L0547:ga",
+          "dsynth:L0547:hr",
+          "dsynth:L0547:hu",
+          "dsynth:L0547:it",
+          "dsynth:L0547:lt",
+          "dsynth:L0547:lv",
+          "dsynth:L0547:mt",
+          "dsynth:L0547:nl",
+          "dsynth:L0547:pl",
+          "dsynth:L0547:pt",
+          "dsynth:L0547:ro",
+          "dsynth:L0547:sk",
+          "dsynth:L0547:sl",
+          "dsynth:L0547:sv",
+          "dsynth:L0590:ga",
+          "dsynth:L0637:bg",
+          "dsynth:L0637:cs",
+          "dsynth:L0637:da",
+          "dsynth:L0637:de",
+          "dsynth:L0637:el",
+          "dsynth:L0637:es",
+          "dsynth:L0637:et",
+          "dsynth:L0637:fi",
+          "dsynth:L0637:fr",
+          "dsynth:L0637:ga",
+          "dsynth:L0637:hr",
+          "dsynth:L0637:hu",
+          "dsynth:L0637:it",
+          "dsynth:L0637:lt",
+          "dsynth:L0637:lv",
+          "dsynth:L0637:mt",
+          "dsynth:L0637:nl",
+          "dsynth:L0637:pl",
+          "dsynth:L0637:pt",
+          "dsynth:L0637:ro",
+          "dsynth:L0637:sk",
+          "dsynth:L0637:sl",
+          "dsynth:L0637:sv",
+          "dsynth:L0713:fr",
+          "dsynth:L0738:fr",
+          "dsynth:L0742:bg",
+          "dsynth:L0742:cs",
+          "dsynth:L0742:da",
+          "dsynth:L0742:de",
+          "dsynth:L0742:el",
+          "dsynth:L0742:es",
+          "dsynth:L0742:et",
+          "dsynth:L0742:fi",
+          "dsynth:L0742:fr",
+          "dsynth:L0742:ga",
+          "dsynth:L0742:hr",
+          "dsynth:L0742:hu",
+          "dsynth:L0742:it",
+          "dsynth:L0742:lt",
+          "dsynth:L0742:lv",
+          "dsynth:L0742:mt",
+          "dsynth:L0742:nl",
+          "dsynth:L0742:pl",
+          "dsynth:L0742:pt",
+          "dsynth:L0742:ro",
+          "dsynth:L0742:sk",
+          "dsynth:L0742:sl",
+          "dsynth:L0742:sv",
+          "dsynth:L0821:fr",
+          "dsynth:L0852:ro",
+          "dsynth:L0936:bg",
+          "dsynth:L0936:cs",
+          "dsynth:L0936:da",
+          "dsynth:L0936:de",
+          "dsynth:L0936:el",
+          "dsynth:L0936:es",
+          "dsynth:L0936:et",
+          "dsynth:L0936:fi",
+          "dsynth:L0936:fr",
+          "dsynth:L0936:ga",
+          "dsynth:L0936:hr",
+          "dsynth:L0936:hu",
+          "dsynth:L0936:it",
+          "dsynth:L0936:lt",
+          "dsynth:L0936:lv",
+          "dsynth:L0936:mt",
+          "dsynth:L0936:nl",
+          "dsynth:L0936:pl",
+          "dsynth:L0936:pt",
+          "dsynth:L0936:ro",
+          "dsynth:L0936:sk",
+          "dsynth:L0936:sl",
+          "dsynth:L0936:sv",
+          "dsynth:L0949:bg"
+        ]
+      },
+      "hit_train_ids": [
+        "dgt-tm-v2021:en-es:1922451",
+        "elrc_admin:ELRC-84-Dutch_Government.en-nl:6187",
+        "fmt-faq-long-ro-00005",
+        "fmt-html_snippet-long-bg-00003",
+        "fmt-html_snippet-long-bg-00014",
+        "fmt-html_snippet-long-ga-00003",
+        "fmt-html_snippet-long-pt-00007",
+        "fmt-list-long-es-00019",
+        "fmt-list-long-et-00069",
+        "fmt-list-long-fr-00006",
+        "fmt-list-long-ro-00003",
+        "fmt-list-long-ro-00052",
+        "fmt-list-long-ro-00080",
+        "fmt-list-medium-ro-00110",
+        "fmt-table-long-fr-00041",
+        "fmt-table-long-fr-00052",
+        "fmt-table-long-ro-00030",
+        "fmt-table-long-ro-00116",
+        "fmt-ui_string-short-es-00037",
+        "globalvoices:en-fr:33802",
+        "paracrawl-v9-head100mib:en-ro:548179",
+        "seedtr:conversational:fr:3a9da9d79d003936",
+        "seedtr:thin:ga:db933a2d7eb518ec"
+      ],
+      "n_hits": 207,
+      "n_near_duplicates": 0,
+      "n_window_matches": 207,
+      "piece_reports": {
+        "piece_00": "c6e3133b033975e0845dd2520df31003ebff5d3c6a6f85efc1f4d3abc72f3fce",
+        "piece_01": "db1cff05bc4ec767c8e7c4be9c76ad9c4a87d730b0b168c177b8ab9f905c8c7f",
+        "piece_02": "f8133b1c40bf78ad66d64b7e70101d9d50e3244b0d55906853b3be7312edf407",
+        "piece_03": "23dc64ef4551c7a561958b434953827c6792c1e5a79ea58152258057d5f3cd4f",
+        "piece_04": "629e1c85fadeab3bf1f75bf6a38ef22a96045baf7fc2d1b0e2ca48b01c5882a2",
+        "piece_05": "2abbd6cd377c5f6b98cfa65abe699fcd257651d6f8a4af2683a48f574632d004",
+        "piece_06": "c645c5c67e18541809b03c1447f22326571c7a46602caf4842bc68cf76e5b583",
+        "piece_07": "b054ef9c8a66533f1f3dede18914f004c2b27c63a9a27815adf5694c3b778a0e"
+      },
+      "rows_audited": 584585,
+      "rows_in_file": 584585,
+      "training_file_full_sha256": "7c3118b073c08d269f86189afe2d0ebe3caff50fe6c7442b4e495b786843c423",
+      "training_file_sha256": "7c3118b073c08d269f86189afe2d0ebe3caff50fe6c7442b4e495b786843c423"
+    }
+  },
+  "choices": [
+    "D-real holds only the scored languages; pairs removed by the cap stay in the pool, not in D-real",
+    "set files are D-real.jsonl and D-synth.jsonl",
+    "D-synth is frozen as it is, 995 lines: the five lines the generator left empty are not added",
+    "the leave-out unit is the line (all languages); the list is the union of the S2 audit hit lines, the L1 audit hit lines and the act-audit lines (item 416), and the seal refuses any difference from that union",
+    "rows with a row flag stay in the file; their counts per language are recorded beside the left-out counts (item 417)",
+    "a WMT26 file that is found stops the seal; an absent one is recorded with the hash of the search result",
+    "the audits of the mixes cover the training rows (S2: all rows of the final mix; L1: the first 839,284 rows)",
+    "the language flagged at the floor is the one item 418 names (it), given by the caller; the seal checks that it is scored"
+  ],
+  "d_real": {
+    "cap": {
+      "percent": 30,
+      "seed": 20261123
+    },
+    "cutoff": "2026-05-01",
+    "disjoint_from_training": {
+      "files": {
+        "bg.jsonl": "81293a98a7a1055d1bc0fab9e3d11dfaa441b20b4945d5f208a7137a335d83ce",
+        "cs.jsonl": "c3027beb6bab33894fc336b11cfd45d1bcd9a132af7c260c0068133a8351259d",
+        "da.jsonl": "aa5c9e4e94586781a45ba584514271044cc8e13e389747ac17d5a2c01a2ab2b5",
+        "de.jsonl": "0415ac5f7b0a8e3805d1b9724cd879db314cdb819cce454463524d5ff54e2060",
+        "el.jsonl": "8e902267690d3eff4713d1e41c6bb0efb1520a81e2039f731da32297a77cb6bc",
+        "es.jsonl": "8f947f19b499eecbd0a98f46d84e709b79c9d4e718fe3c55045860625ee3b316",
+        "et.jsonl": "f59b9881571345189420fc17ba9d8622bfb77bcb2ae34d238035d9f37a973ba9",
+        "fi.jsonl": "6502456eb4ebd0da11bb4923e989f93290a9e8f6d2d5e7ef721f2899bfe259c4",
+        "fr.jsonl": "353a53fa0933d7cad2df595d87b33deac9cb934fa28fcc99687d3b4e8abf2b76",
+        "ga.jsonl": "2f5f1209678de015d0d5a0426974b2816b1fbff0433816f51e08822139feb209",
+        "hr.jsonl": "3f4bb1a7bd77696eac59f5c1b1f9b35f9eb706520f1231121eff70d01ab23c07",
+        "hu.jsonl": "b22f2c87415a198d3d37cc6f5e3aacc1a6e354472f1a79a62754a0adfaf13218",
+        "it.jsonl": "2e91c6d0483b15b40944f9144778c6ac3d6e3728b8677ec32ddf11d678d338c6",
+        "lt.jsonl": "10698ef57135e9dc226f681aa7f17a6be63a04f57f50aa73b4c50ed880a2547e",
+        "lv.jsonl": "a325783c498ec00708bd81ccc14f98b2b84ab8e17e71009a733239f6c8a07c1b",
+        "mt.jsonl": "6c3622718ce6c7e63935c1f4b9de6a1654ff3bdae7dc2df59bc8079eda33b5aa",
+        "nl.jsonl": "b946e6a7f37776c522d00402b1cacd1594cc874cbc2897c91aee4fc4ecc4b57b",
+        "pl.jsonl": "5938455cb3cd32f063548a6234137e1cc4ec83ea4eb8e947adecba6ddb2d70c5",
+        "pt.jsonl": "091b63e9068b3e83ce543aa5c03a2b7064889f20854e1b5cdaf3c19a4b88db7b",
+        "ro.jsonl": "cd95511d3e4ea7e4555b7033686014b98779ce15a9cb694b1a3f4d5dd2864781",
+        "sk.jsonl": "cca1b816589e4925bed522d52246a980affa3eeadfb9c7f340523f7f3e3ac70b",
+        "sl.jsonl": "699ba32e4d233e3883861dc7aaf777dc4dd8d7144fee784b46853479d6a3bf34",
+        "sv.jsonl": "b5eec5c3a8c86d59d16257bc8ee234502eeb77a7e1de3c29cf09eb0ac0e416bb"
+      },
+      "shared_pairs": 0,
+      "shared_sentences": 0,
+      "training_rows": 3156524
+    },
+    "file_sha256": "55d7f7efbd070138eb7560d27ae2ca6e062c9cf24dbb7fef4ddb5a3879cd7a20",
+    "flagged_at_floor": {
+      "it": {
+        "contributors_after_cap": 11,
+        "floor_contributors": 10,
+        "floor_pairs": 300,
+        "pairs_after_cap": 311
+      }
+    },
+    "lines": 6566,
+    "not_tested_languages": [
+      "bg",
+      "cs",
+      "da",
+      "el",
+      "et",
+      "fi",
+      "ga",
+      "hr",
+      "hu",
+      "lt",
+      "lv",
+      "mt",
+      "pl",
+      "pt",
+      "ro",
+      "sk",
+      "sl",
+      "sv"
+    ],
+    "pool_sha256": "f6d447f4d538bfd66d00622ea0326b3927c02c150873c41baf30157017bda8ec",
+    "raw_inputs_sha256": {
+      "bul_sentences_detailed.tsv.bz2": "50882e6e5e6367a8eef96e657c659ab525a0dfe63ecb5394588acde8bae21f7a",
+      "ces_sentences_detailed.tsv.bz2": "5bfd41ea5ac3277d88948047eda293d4ed8fec923e5b90820d4a96ba2a554af8",
+      "dan_sentences_detailed.tsv.bz2": "2b8090dfe08b38e1ed3e7a148c9cbfe38e908035b0799862e50298a08cfe9356",
+      "deu_sentences_detailed.tsv.bz2": "69600c2f96ac4cf5d45fb88f2f469b57aff20b4df15096481ac81c0098e3d38e",
+      "ell_sentences_detailed.tsv.bz2": "46bbebf178258ad2454857e660d58651ae325f4dd5acf6e6fa9729ab255a1a03",
+      "eng_sentences_detailed.tsv.bz2": "3a0e7a2fdd7cbad76f226de4c28371a15a2fc4d115001617288b16a35c6293db",
+      "est_sentences_detailed.tsv.bz2": "e09dfc5f9fd74b7b3385a81ec5cd0a0b6e5ec96aa5a979664b1a763971beeb08",
+      "fin_sentences_detailed.tsv.bz2": "93e70148bb8ab564f5ffa891b1ba048e93a0229d94cdf2f3fd83be098a282954",
+      "fra_sentences_detailed.tsv.bz2": "3d7feee8d677b24233be6955018fcac5e9f4fc1c06327b25f4479cc1d162a8bb",
+      "gle_sentences_detailed.tsv.bz2": "e901f62638b63736faf74217934935515ed100d367f2c6fbe6b6111710a608a2",
+      "hrv_sentences_detailed.tsv.bz2": "df3675d5984d2c577f3453d603af88c17f4ecbbbf97c6bb342de5d61284c056f",
+      "hun_sentences_detailed.tsv.bz2": "44a19052e38ea3709b44067ac221b7afbe1795e82cddfe16e2898e5952f752be",
+      "ita_sentences_detailed.tsv.bz2": "8644595c7f87a375909eed7830dd34785d59bf7d802937d420a84831008e933c",
+      "links/links.csv": "a94757d8a6bb99bba7df2e06bcba822c38d4bf0b3e1f8fc6e72f20a564428ddb",
+      "lit_sentences_detailed.tsv.bz2": "889276c28b55ad4a9189a535a2224fceaa1d26b8ca121cc9dd3eeebb687037d2",
+      "lvs_sentences_detailed.tsv.bz2": "8eeaa5dd3307fc6dffa28bfc9a9e75e581499f3cfcd1a8605a5dabb6b9e057d8",
+      "mlt_sentences_detailed.tsv.bz2": "1fef1a158b9f0c2bef95dcd934d4ae61dfc5bf13611b061768e9678977c799e1",
+      "nld_sentences_detailed.tsv.bz2": "3899f16914ca7cab5cef5e2d547d2b9e9b53d13272b8a4281bbfac70ef7616c0",
+      "pol_sentences_detailed.tsv.bz2": "d0f99a1fae1aba1ef7ee17b1b487cdcb87f9ba00c8e0457a62b38c6919a0b807",
+      "por_sentences_detailed.tsv.bz2": "801bcb759061280471a5ccded5a9ba759b6df44937fcd575d6076ed2f8aacf73",
+      "ron_sentences_detailed.tsv.bz2": "223ce9b81862a06a6f2681ea07c248f5dca6069ea8699347cfa0dd75087db4a2",
+      "slk_sentences_detailed.tsv.bz2": "469e97fb5cee43d99f46f7a19ccbefea56265556de1816c1f8841ef01fb217dc",
+      "slv_sentences_detailed.tsv.bz2": "e711d0c6993f03716a2553376a8526a5a1dff4efff0202980f4c7e8747c27e1f",
+      "spa_sentences_detailed.tsv.bz2": "7c41001b1790fffa0dd794f05ec8dcac6d51251d4374d884e5c88d14b4b2e327",
+      "swe_sentences_detailed.tsv.bz2": "c09876007f2b6b8f10ef2927aee371d29178792b6f64b04e98b8f234c1dd2f17"
+    },
+    "scored_languages": [
+      "de",
+      "es",
+      "fr",
+      "it",
+      "nl"
+    ],
+    "table": [
+      {
+        "contributors": 2,
+        "contributors_after_cap": 0,
+        "language": "bg",
+        "pairs": 39,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 4,
+        "contributors_after_cap": 4,
+        "language": "cs",
+        "pairs": 1030,
+        "pairs_after_cap": 7,
+        "scored": false,
+        "top_share_after_cap": 0.285714
+      },
+      {
+        "contributors": 4,
+        "contributors_after_cap": 4,
+        "language": "da",
+        "pairs": 9,
+        "pairs_after_cap": 4,
+        "scored": false,
+        "top_share_after_cap": 0.25
+      },
+      {
+        "contributors": 37,
+        "contributors_after_cap": 37,
+        "language": "de",
+        "pairs": 3002,
+        "pairs_after_cap": 2060,
+        "scored": true,
+        "top_share_after_cap": 0.3
+      },
+      {
+        "contributors": 2,
+        "contributors_after_cap": 0,
+        "language": "el",
+        "pairs": 83,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 26,
+        "contributors_after_cap": 26,
+        "language": "es",
+        "pairs": 484,
+        "pairs_after_cap": 484,
+        "scored": true,
+        "top_share_after_cap": 0.21281
+      },
+      {
+        "contributors": 3,
+        "contributors_after_cap": 0,
+        "language": "et",
+        "pairs": 8,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 6,
+        "contributors_after_cap": 6,
+        "language": "fi",
+        "pairs": 17,
+        "pairs_after_cap": 8,
+        "scored": false,
+        "top_share_after_cap": 0.25
+      },
+      {
+        "contributors": 35,
+        "contributors_after_cap": 35,
+        "language": "fr",
+        "pairs": 3808,
+        "pairs_after_cap": 3254,
+        "scored": true,
+        "top_share_after_cap": 0.299939
+      },
+      {
+        "contributors": 3,
+        "contributors_after_cap": 0,
+        "language": "ga",
+        "pairs": 9,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 4,
+        "contributors_after_cap": 4,
+        "language": "hr",
+        "pairs": 14,
+        "pairs_after_cap": 10,
+        "scored": false,
+        "top_share_after_cap": 0.3
+      },
+      {
+        "contributors": 6,
+        "contributors_after_cap": 6,
+        "language": "hu",
+        "pairs": 1531,
+        "pairs_after_cap": 28,
+        "scored": false,
+        "top_share_after_cap": 0.285714
+      },
+      {
+        "contributors": 11,
+        "contributors_after_cap": 11,
+        "language": "it",
+        "pairs": 2415,
+        "pairs_after_cap": 311,
+        "scored": true,
+        "top_share_after_cap": 0.299035
+      },
+      {
+        "contributors": 1,
+        "contributors_after_cap": 0,
+        "language": "lt",
+        "pairs": 2,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 3,
+        "contributors_after_cap": 0,
+        "language": "lv",
+        "pairs": 65,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 0,
+        "contributors_after_cap": 0,
+        "language": "mt",
+        "pairs": 0,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 18,
+        "contributors_after_cap": 18,
+        "language": "nl",
+        "pairs": 457,
+        "pairs_after_cap": 457,
+        "scored": true,
+        "top_share_after_cap": 0.277899
+      },
+      {
+        "contributors": 13,
+        "contributors_after_cap": 13,
+        "language": "pl",
+        "pairs": 66,
+        "pairs_after_cap": 66,
+        "scored": false,
+        "top_share_after_cap": 0.181818
+      },
+      {
+        "contributors": 15,
+        "contributors_after_cap": 15,
+        "language": "pt",
+        "pairs": 1620,
+        "pairs_after_cap": 291,
+        "scored": false,
+        "top_share_after_cap": 0.298969
+      },
+      {
+        "contributors": 6,
+        "contributors_after_cap": 6,
+        "language": "ro",
+        "pairs": 1598,
+        "pairs_after_cap": 21,
+        "scored": false,
+        "top_share_after_cap": 0.285714
+      },
+      {
+        "contributors": 2,
+        "contributors_after_cap": 0,
+        "language": "sk",
+        "pairs": 77,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 1,
+        "contributors_after_cap": 0,
+        "language": "sl",
+        "pairs": 2,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      },
+      {
+        "contributors": 3,
+        "contributors_after_cap": 0,
+        "language": "sv",
+        "pairs": 3,
+        "pairs_after_cap": 0,
+        "scored": false,
+        "top_share_after_cap": 0.0
+      }
+    ],
+    "thresholds": {
+      "min_contributors": 10,
+      "min_pairs": 300
+    },
+    "wmt26": {
+      "files_found": [],
+      "present": false,
+      "result": {
+        "date_check": "no WMT26 file: no item is dated, so none is used",
+        "pattern": "wmt[-_ ]?26",
+        "present": false,
+        "roots": [
+          "<working repository>",
+          "raw"
+        ]
+      },
+      "result_sha256": "9abbf8e407357d165d783498482a46dd3479f9ddc4f100be743f645e31d82955"
+    }
+  },
+  "d_synth": {
+    "file_sha256": "86ff38e526deb1600b6fb719125bfab12e7be157b63d425f31eee9134941d596",
+    "gate": {
+      "bg": {
+        "below": false,
+        "chrfpp": 64.78,
+        "threshold": 55.9
+      },
+      "cs": {
+        "below": false,
+        "chrfpp": 57.93,
+        "threshold": 50.3
+      },
+      "da": {
+        "below": false,
+        "chrfpp": 67.65,
+        "threshold": 60.7
+      },
+      "de": {
+        "below": false,
+        "chrfpp": 66.17,
+        "threshold": 56.2
+      },
+      "el": {
+        "below": false,
+        "chrfpp": 53.73,
+        "threshold": 45.1
+      },
+      "es": {
+        "below": false,
+        "chrfpp": 53.65,
+        "threshold": 48.0
+      },
+      "et": {
+        "below": false,
+        "chrfpp": 57.27,
+        "threshold": 54.9
+      },
+      "fi": {
+        "below": false,
+        "chrfpp": 57.63,
+        "threshold": 46.6
+      },
+      "fr": {
+        "below": false,
+        "chrfpp": 70.99,
+        "threshold": 63.6
+      },
+      "ga": {
+        "below": false,
+        "chrfpp": 56.12,
+        "threshold": 56.0
+      },
+      "hr": {
+        "below": false,
+        "chrfpp": 57.58,
+        "threshold": 48.8
+      },
+      "hu": {
+        "below": false,
+        "chrfpp": 56.86,
+        "threshold": 45.4
+      },
+      "it": {
+        "below": false,
+        "chrfpp": 56.84,
+        "threshold": 51.0
+      },
+      "lt": {
+        "below": false,
+        "chrfpp": 56.17,
+        "threshold": 53.6
+      },
+      "lv": {
+        "below": false,
+        "chrfpp": 58.38,
+        "threshold": 55.7
+      },
+      "mt": {
+        "below": true,
+        "chrfpp": 62.98,
+        "threshold": 64.5
+      },
+      "nl": {
+        "below": false,
+        "chrfpp": 55.93,
+        "threshold": 49.0
+      },
+      "pl": {
+        "below": false,
+        "chrfpp": 50.79,
+        "threshold": 43.5
+      },
+      "pt": {
+        "below": false,
+        "chrfpp": 67.68,
+        "threshold": 62.8
+      },
+      "ro": {
+        "below": false,
+        "chrfpp": 63.28,
+        "threshold": 56.2
+      },
+      "sk": {
+        "below": false,
+        "chrfpp": 58.71,
+        "threshold": 49.7
+      },
+      "sl": {
+        "below": false,
+        "chrfpp": 58.26,
+        "threshold": 48.7
+      },
+      "sv": {
+        "below": false,
+        "chrfpp": 69.36,
+        "threshold": 60.8
+      }
+    },
+    "generator": {
+      "model": "mistral/mistral-large-4",
+      "plan_sha256": "f4eed0abbaf5f4c975d069529114417be35456de569e6667b556902446506c4f",
+      "prompt_fingerprint": "d56fc32ee4195963d4482ec99728cf9d952a564198029623a79da40e407ba314",
+      "prompt_version": "dsynth-prompts-v5",
+      "seed": 20261123,
+      "threshold_sha256": "78b4fce8cc36a30ec2ccf1f3f3a1f7303480b6f47608c94010dacbe8ec5f10cc",
+      "version": "dsynth-gen-v1-2026-11-30"
+    },
+    "inputs_sha256": {
+      "MANIFEST.json": "b0a96567faa3158ec1cce5538467d04eef06ba6db734f0d6bc293294cdf1272a",
+      "act_audit.json": "0206f5d872dbf1871f692734da1e7ea4fee4e6596aee02e2692e9e90c5c67702",
+      "hit_line_ids.txt": "f97c5891dd57230c1bd40a64e07c8d940d2140ad101e3f9322439040e57fdecc",
+      "report.txt": "efaf1e19fa59743afec5260b728c6199e681f8e70c5e8ad728acad2ca4d9f1b5",
+      "run_manifest.json": "7956c5aff8e8c6d3cacfaf67f761bd4f1ce3a967efe817588145c516a9464046",
+      "threshold_proposal.json": "78b4fce8cc36a30ec2ccf1f3f3a1f7303480b6f47608c94010dacbe8ec5f10cc"
+    },
+    "languages": [
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "es",
+      "et",
+      "fi",
+      "fr",
+      "ga",
+      "hr",
+      "hu",
+      "it",
+      "lt",
+      "lv",
+      "mt",
+      "nl",
+      "pl",
+      "pt",
+      "ro",
+      "sk",
+      "sl",
+      "sv"
+    ],
+    "leave_out": {
+      "lines": [
+        "L0054",
+        "L0171",
+        "L0270",
+        "L0307",
+        "L0399",
+        "L0444",
+        "L0627",
+        "L0784"
+      ],
+      "rows": [
+        "dsynth:L0054:fr",
+        "dsynth:L0171:ga",
+        "dsynth:L0270:ga",
+        "dsynth:L0307:ro",
+        "dsynth:L0399:es",
+        "dsynth:L0444:fr",
+        "dsynth:L0627:ga",
+        "dsynth:L0784:es"
+      ]
+    },
+    "lines_missing": [
+      "L0476",
+      "L0659",
+      "L0747",
+      "L0811",
+      "L0966"
+    ],
+    "lines_planned": 1000,
+    "lines_written": 995,
+    "reliability": {
+      "bg": {
+        "reliable": 986,
+        "unreliable_row": 9
+      },
+      "cs": {
+        "reliable": 986,
+        "unreliable_row": 9
+      },
+      "da": {
+        "reliable": 983,
+        "unreliable_row": 12
+      },
+      "de": {
+        "reliable": 988,
+        "unreliable_row": 7
+      },
+      "el": {
+        "reliable": 987,
+        "unreliable_row": 8
+      },
+      "es": {
+        "reliable": 978,
+        "unreliable_row": 17
+      },
+      "et": {
+        "reliable": 979,
+        "unreliable_row": 16
+      },
+      "fi": {
+        "reliable": 978,
+        "unreliable_row": 17
+      },
+      "fr": {
+        "reliable": 987,
+        "unreliable_row": 8
+      },
+      "ga": {
+        "reliable": 966,
+        "unreliable_row": 29
+      },
+      "hr": {
+        "reliable": 980,
+        "unreliable_row": 15
+      },
+      "hu": {
+        "reliable": 971,
+        "unreliable_row": 24
+      },
+      "it": {
+        "reliable": 989,
+        "unreliable_row": 6
+      },
+      "lt": {
+        "reliable": 987,
+        "unreliable_row": 8
+      },
+      "lv": {
+        "reliable": 979,
+        "unreliable_row": 16
+      },
+      "mt": {
+        "unreliable_both": 16,
+        "unreliable_language": 979
+      },
+      "nl": {
+        "reliable": 981,
+        "unreliable_row": 14
+      },
+      "pl": {
+        "reliable": 954,
+        "unreliable_row": 41
+      },
+      "pt": {
+        "reliable": 986,
+        "unreliable_row": 9
+      },
+      "ro": {
+        "reliable": 982,
+        "unreliable_row": 13
+      },
+      "sk": {
+        "reliable": 988,
+        "unreliable_row": 7
+      },
+      "sl": {
+        "reliable": 967,
+        "unreliable_row": 28
+      },
+      "sv": {
+        "reliable": 988,
+        "unreliable_row": 7
+      }
+    },
+    "row_reasons": {
+      "empty": 291,
+      "truncated": 14,
+      "wrong_language": 31
+    },
+    "rows": 22885,
+    "rows_by_language": {
+      "bg": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 9,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 952
+      },
+      "cs": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 9,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 952
+      },
+      "da": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 12,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 950
+      },
+      "de": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 7,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 955
+      },
+      "el": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 8,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 954
+      },
+      "es": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 17,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 944
+      },
+      "et": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 16,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 945
+      },
+      "fi": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 17,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 944
+      },
+      "fr": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 8,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 953
+      },
+      "ga": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 29,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 932
+      },
+      "hr": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 15,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 947
+      },
+      "hu": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 24,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 938
+      },
+      "it": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 6,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 956
+      },
+      "lt": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 8,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 953
+      },
+      "lv": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 16,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 945
+      },
+      "mt": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 16,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 945
+      },
+      "nl": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 14,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 947
+      },
+      "pl": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 41,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 921
+      },
+      "pt": {
+        "flagged_and_left_out": 2,
+        "flagged_rows": 9,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 954
+      },
+      "ro": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 13,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 948
+      },
+      "sk": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 7,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 954
+      },
+      "sl": {
+        "flagged_and_left_out": 1,
+        "flagged_rows": 28,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 934
+      },
+      "sv": {
+        "flagged_and_left_out": 0,
+        "flagged_rows": 7,
+        "left_out_rows": 34,
+        "rows": 995,
+        "usable_rows": 954
+      }
+    },
+    "unreliable_languages": [
+      "mt"
+    ]
+  },
+  "deviations": [
+    "item 419: D-synth has 995 lines, not the 1,000 of section 3 (item 149; lines L0476, L0659, L0747, L0811 and L0966 were never written)",
+    "item 419: the validation set V-D of section 3 was never drawn, and no D set was used to choose L1 or any earlier candidate",
+    "item 419: WMT26 is absent; cs and et have no real conversational test"
+  ],
+  "earlier_reads": [
+    "D-real pool: Tatoeba exports and links counted by <working repository file> on 2026-11-23 (counts per language and contributor, <working repository file>, <working repository file>); no model read or scored it.",
+    "D-real pool file pairs.jsonl read as evaluation set \"D-real\" by the leakage audits of section 10 (<working repository file> and its pieces: <working repository file>, <working repository file>, <working repository file>, <working repository file>; 95 audit report files name a D set): window and near-duplicate counts and hit ids only, no model.",
+    "D-real pairs: the reader <working repository file> (Tatoeba D-real) exists; no result file of any run names D-real as a scored set.",
+    "D-synth lines and translations written, checked (language ID, duplicates, cutoff, 8-word windows against FLORES+ dev) and counted by the generator <working repository file> on 2026-11-30 and 2026-12-01 (<working repository file>, <working repository file>); the quality gate translated FLORES+ dev only and scored chrF++ against FLORES+ references, never against D-synth lines.",
+    "D-synth rows read by the act audit against the 1,046 pool acts (<working repository file>, 8 rows with a shared 8-word window) and by the firewall audit of the seed-translation tool (<working repository file>, item 150).",
+    "D-synth uploaded as a private copy of the lines (item 155); no scoring.",
+    "Scan of results, study and logs for data files that name D-real, D-synth, dsynth.jsonl or d_sealed: 95 audit reports and 31 other files (tatoeba pool manifest copies in audit data roots, generator reports and logs, seed-translate dry runs, the power-analysis family table); none is a score table of a system on D-real or D-synth.",
+    "No system output exists on D-real or D-synth: no model scored either set before this seal."
+  ],
+  "leave_out": {
+    "by_source": {
+      "L1": [
+        "L0024",
+        "L0032",
+        "L0078",
+        "L0082",
+        "L0095",
+        "L0160",
+        "L0202",
+        "L0283",
+        "L0299",
+        "L0348",
+        "L0358",
+        "L0409",
+        "L0420",
+        "L0445",
+        "L0455",
+        "L0547",
+        "L0590",
+        "L0637",
+        "L0713",
+        "L0738",
+        "L0742",
+        "L0821",
+        "L0852",
+        "L0936",
+        "L0949",
+        "L0989"
+      ],
+      "S2": [
+        "L0032",
+        "L0078",
+        "L0082",
+        "L0095",
+        "L0160",
+        "L0283",
+        "L0299",
+        "L0348",
+        "L0358",
+        "L0409",
+        "L0420",
+        "L0445",
+        "L0455",
+        "L0547",
+        "L0590",
+        "L0637",
+        "L0713",
+        "L0738",
+        "L0742",
+        "L0821",
+        "L0852",
+        "L0936",
+        "L0949"
+      ],
+      "act_audit": [
+        "L0054",
+        "L0171",
+        "L0270",
+        "L0307",
+        "L0399",
+        "L0444",
+        "L0627",
+        "L0784"
+      ]
+    },
+    "file_sha256": "3b97ff91ad8070a2aaf8533e925d5a62937cae4fcd5bea1cc8ac18988436f523",
+    "lines": [
+      "L0024",
+      "L0032",
+      "L0054",
+      "L0078",
+      "L0082",
+      "L0095",
+      "L0160",
+      "L0171",
+      "L0202",
+      "L0270",
+      "L0283",
+      "L0299",
+      "L0307",
+      "L0348",
+      "L0358",
+      "L0399",
+      "L0409",
+      "L0420",
+      "L0444",
+      "L0445",
+      "L0455",
+      "L0547",
+      "L0590",
+      "L0627",
+      "L0637",
+      "L0713",
+      "L0738",
+      "L0742",
+      "L0784",
+      "L0821",
+      "L0852",
+      "L0936",
+      "L0949",
+      "L0989"
+    ],
+    "unit": "line (all languages)"
+  },
+  "seal_manifest_sha256": "4a9aaab3f6676df10f4fdf26468e12c86065630e1ed76e793f0d1988dc87281d",
+  "sealed_on": "2026-12-05",
+  "seed": 20261123
+}

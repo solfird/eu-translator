@@ -1,0 +1,138 @@
+COMET-22 of the systems on the sealed sets. DESCRIPTIVE ONLY: COMET-22 is a veto only (item 340; its use is fixed by item 423) and decides nothing.
+Leave-out lists applied: yes (b_c_e 2b695188b2a90c7da29f9ee7c4fb97a9d5de5bae5480895a3b9b5f8cfa9d7649, d 3b97ff91ad8070a2aaf8533e925d5a62937cae4fcd5bea1cc8ac18988436f523). Model: Unbabel/wmt22-comet-da, run on a pod. Maltese has no COMET-22 score and is never scored.
+Pooled: the mean over the directions of the mean score of each direction (items 349 and 401). A direction is en-xx (B, C, E) or en-xx and xx-en (D-real, D-synth).
+
+== B: pooled COMET-22 of each system, over the directions the system covers
+L2D2               22 directions   99836 pairs  pooled 0.9079
+L1                 22 directions   99836 pairs  pooled 0.9075
+S2                 22 directions   99836 pairs  pooled 0.9037
+OVH translate      11 directions   49918 pairs  pooled 0.9045
+EuroLLM-9B         22 directions   99836 pairs  pooled 0.9053
+Qwen3.8-27B        22 directions   99836 pairs  pooled 0.9023
+Gemma-4-26B-A4B    22 directions   99836 pairs  pooled 0.8851
+
+== B: L2D2 against each system, on the directions the two cover
+L1                 22 directions  L2D2 0.9079  L1 0.9075  L2D2 minus L1 +0.0004
+S2                 22 directions  L2D2 0.9079  S2 0.9037  L2D2 minus S2 +0.0042
+OVH translate      11 directions  L2D2 0.9060  OVH translate 0.9045  L2D2 minus OVH translate +0.0015
+EuroLLM-9B         22 directions  L2D2 0.9079  EuroLLM-9B 0.9053  L2D2 minus EuroLLM-9B +0.0026
+Qwen3.8-27B        22 directions  L2D2 0.9079  Qwen3.8-27B 0.9023  L2D2 minus Qwen3.8-27B +0.0055
+Gemma-4-26B-A4B    22 directions  L2D2 0.9079  Gemma-4-26B-A4B 0.8851  L2D2 minus Gemma-4-26B-A4B +0.0227
+
+== B: all the systems, on the 11 directions all of them cover: en-cs en-da en-de en-es en-fi en-fr en-it en-nl en-pl en-pt en-sv
+L2D2               11 directions   49918 pairs  pooled 0.9060
+L1                 11 directions   49918 pairs  pooled 0.9057  L2D2 minus L1 +0.0003
+S2                 11 directions   49918 pairs  pooled 0.9040  L2D2 minus S2 +0.0020
+OVH translate      11 directions   49918 pairs  pooled 0.9045  L2D2 minus OVH translate +0.0015
+EuroLLM-9B         11 directions   49918 pairs  pooled 0.9042  L2D2 minus EuroLLM-9B +0.0017
+Qwen3.8-27B        11 directions   49918 pairs  pooled 0.9042  L2D2 minus Qwen3.8-27B +0.0018
+Gemma-4-26B-A4B    11 directions   49918 pairs  pooled 0.9020  L2D2 minus Gemma-4-26B-A4B +0.0040
+note: Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded
+
+== C: pooled COMET-22 of each system, over the directions the system covers
+L2D2               22 directions   39213 pairs  pooled 0.8996
+L1                 22 directions   39213 pairs  pooled 0.8996
+S2                 22 directions   39213 pairs  pooled 0.9006
+OVH translate      11 directions   19464 pairs  pooled 0.8958
+EuroLLM-9B         22 directions   39213 pairs  pooled 0.9021
+Qwen3.8-27B        22 directions   39213 pairs  pooled 0.9020
+Gemma-4-26B-A4B    22 directions   39213 pairs  pooled 0.8380
+
+== C: L2D2 against each system, on the directions the two cover
+L1                 22 directions  L2D2 0.8996  L1 0.8996  L2D2 minus L1 +0.0000
+S2                 22 directions  L2D2 0.8996  S2 0.9006  L2D2 minus S2 -0.0010
+OVH translate      11 directions  L2D2 0.8971  OVH translate 0.8958  L2D2 minus OVH translate +0.0013
+EuroLLM-9B         22 directions  L2D2 0.8996  EuroLLM-9B 0.9021  L2D2 minus EuroLLM-9B -0.0025
+Qwen3.8-27B        22 directions  L2D2 0.8996  Qwen3.8-27B 0.9020  L2D2 minus Qwen3.8-27B -0.0024
+Gemma-4-26B-A4B    22 directions  L2D2 0.8996  Gemma-4-26B-A4B 0.8380  L2D2 minus Gemma-4-26B-A4B +0.0616
+
+== C: all the systems, on the 11 directions all of them cover: en-cs en-da en-de en-es en-fi en-fr en-it en-nl en-pl en-pt en-sv
+L2D2               11 directions   19464 pairs  pooled 0.8971
+L1                 11 directions   19464 pairs  pooled 0.8977  L2D2 minus L1 -0.0006
+S2                 11 directions   19464 pairs  pooled 0.9002  L2D2 minus S2 -0.0031
+OVH translate      11 directions   19464 pairs  pooled 0.8958  L2D2 minus OVH translate +0.0013
+EuroLLM-9B         11 directions   19464 pairs  pooled 0.9006  L2D2 minus EuroLLM-9B -0.0035
+Qwen3.8-27B        11 directions   19464 pairs  pooled 0.9029  L2D2 minus Qwen3.8-27B -0.0058
+Gemma-4-26B-A4B    11 directions   19464 pairs  pooled 0.8440  L2D2 minus Gemma-4-26B-A4B +0.0531
+note: Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded
+
+== E: pooled COMET-22 of each system, over the directions the system covers
+L2D2                1 directions     429 pairs  pooled 0.8967
+L1                  1 directions     429 pairs  pooled 0.8975
+S2                  1 directions     429 pairs  pooled 0.8984
+OVH translate       1 directions     429 pairs  pooled 0.9046
+EuroLLM-9B          1 directions     429 pairs  pooled 0.8963
+Qwen3.8-27B         1 directions     429 pairs  pooled 0.8992
+Gemma-4-26B-A4B     1 directions     429 pairs  pooled 0.8964
+
+== E: L2D2 against each system, on the directions the two cover
+L1                  1 directions  L2D2 0.8967  L1 0.8975  L2D2 minus L1 -0.0007
+S2                  1 directions  L2D2 0.8967  S2 0.8984  L2D2 minus S2 -0.0016
+OVH translate       1 directions  L2D2 0.8967  OVH translate 0.9046  L2D2 minus OVH translate -0.0078
+EuroLLM-9B          1 directions  L2D2 0.8967  EuroLLM-9B 0.8963  L2D2 minus EuroLLM-9B +0.0004
+Qwen3.8-27B         1 directions  L2D2 0.8967  Qwen3.8-27B 0.8992  L2D2 minus Qwen3.8-27B -0.0024
+Gemma-4-26B-A4B     1 directions  L2D2 0.8967  Gemma-4-26B-A4B 0.8964  L2D2 minus Gemma-4-26B-A4B +0.0003
+
+== E: all the systems, on the 1 directions all of them cover: en-fr
+L2D2                1 directions     429 pairs  pooled 0.8967
+L1                  1 directions     429 pairs  pooled 0.8975  L2D2 minus L1 -0.0007
+S2                  1 directions     429 pairs  pooled 0.8984  L2D2 minus S2 -0.0016
+OVH translate       1 directions     429 pairs  pooled 0.9046  L2D2 minus OVH translate -0.0078
+EuroLLM-9B          1 directions     429 pairs  pooled 0.8963  L2D2 minus EuroLLM-9B +0.0004
+Qwen3.8-27B         1 directions     429 pairs  pooled 0.8992  L2D2 minus Qwen3.8-27B -0.0024
+Gemma-4-26B-A4B     1 directions     429 pairs  pooled 0.8964  L2D2 minus Gemma-4-26B-A4B +0.0003
+note: Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded
+
+== D-real: pooled COMET-22 of each system, over the directions the system covers
+L2D2               10 directions   13132 pairs  pooled 0.9093
+L1                 10 directions   13132 pairs  pooled 0.9084
+S2                 10 directions   13132 pairs  pooled 0.9094
+OVH translate      10 directions   13132 pairs  pooled 0.9072
+EuroLLM-9B         10 directions   13132 pairs  pooled 0.9166
+Qwen3.8-27B        10 directions   13132 pairs  pooled 0.9177
+Gemma-4-26B-A4B    10 directions   13132 pairs  pooled 0.9208
+
+== D-real: L2D2 against each system, on the directions the two cover
+L1                 10 directions  L2D2 0.9093  L1 0.9084  L2D2 minus L1 +0.0009
+S2                 10 directions  L2D2 0.9093  S2 0.9094  L2D2 minus S2 -0.0001
+OVH translate      10 directions  L2D2 0.9093  OVH translate 0.9072  L2D2 minus OVH translate +0.0021
+EuroLLM-9B         10 directions  L2D2 0.9093  EuroLLM-9B 0.9166  L2D2 minus EuroLLM-9B -0.0072
+Qwen3.8-27B        10 directions  L2D2 0.9093  Qwen3.8-27B 0.9177  L2D2 minus Qwen3.8-27B -0.0084
+Gemma-4-26B-A4B    10 directions  L2D2 0.9093  Gemma-4-26B-A4B 0.9208  L2D2 minus Gemma-4-26B-A4B -0.0115
+
+== D-real: all the systems, on the 10 directions all of them cover: de-en en-de en-es en-fr en-it en-nl es-en fr-en it-en nl-en
+L2D2               10 directions   13132 pairs  pooled 0.9093
+L1                 10 directions   13132 pairs  pooled 0.9084  L2D2 minus L1 +0.0009
+S2                 10 directions   13132 pairs  pooled 0.9094  L2D2 minus S2 -0.0001
+OVH translate      10 directions   13132 pairs  pooled 0.9072  L2D2 minus OVH translate +0.0021
+EuroLLM-9B         10 directions   13132 pairs  pooled 0.9166  L2D2 minus EuroLLM-9B -0.0072
+Qwen3.8-27B        10 directions   13132 pairs  pooled 0.9177  L2D2 minus Qwen3.8-27B -0.0084
+Gemma-4-26B-A4B    10 directions   13132 pairs  pooled 0.9208  L2D2 minus Gemma-4-26B-A4B -0.0115
+note: Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded
+
+== D-synth: pooled COMET-22 of each system, over the directions the system covers
+L2D2               44 directions   41664 pairs  pooled 0.9128
+L1                 44 directions   41664 pairs  pooled 0.9123
+S2                 44 directions   41664 pairs  pooled 0.9116
+OVH translate      22 directions   20860 pairs  pooled 0.9113
+EuroLLM-9B         44 directions   41664 pairs  pooled 0.9164
+Qwen3.8-27B        44 directions   41664 pairs  pooled 0.9170
+Gemma-4-26B-A4B    44 directions   41664 pairs  pooled 0.9129
+
+== D-synth: L2D2 against each system, on the directions the two cover
+L1                 44 directions  L2D2 0.9128  L1 0.9123  L2D2 minus L1 +0.0006
+S2                 44 directions  L2D2 0.9128  S2 0.9116  L2D2 minus S2 +0.0013
+OVH translate      22 directions  L2D2 0.9163  OVH translate 0.9113  L2D2 minus OVH translate +0.0051
+EuroLLM-9B         44 directions  L2D2 0.9128  EuroLLM-9B 0.9164  L2D2 minus EuroLLM-9B -0.0036
+Qwen3.8-27B        44 directions  L2D2 0.9128  Qwen3.8-27B 0.9170  L2D2 minus Qwen3.8-27B -0.0041
+Gemma-4-26B-A4B    44 directions  L2D2 0.9128  Gemma-4-26B-A4B 0.9129  L2D2 minus Gemma-4-26B-A4B -0.0000
+
+== D-synth: all the systems, on the 22 directions all of them cover: cs-en da-en de-en en-cs en-da en-de en-es en-fi en-fr en-it en-nl en-pl en-pt en-sv es-en fi-en fr-en it-en nl-en pl-en pt-en sv-en
+L2D2               22 directions   20860 pairs  pooled 0.9163
+L1                 22 directions   20860 pairs  pooled 0.9158  L2D2 minus L1 +0.0006
+S2                 22 directions   20860 pairs  pooled 0.9154  L2D2 minus S2 +0.0009
+OVH translate      22 directions   20860 pairs  pooled 0.9113  L2D2 minus OVH translate +0.0051
+EuroLLM-9B         22 directions   20860 pairs  pooled 0.9212  L2D2 minus EuroLLM-9B -0.0049
+Qwen3.8-27B        22 directions   20860 pairs  pooled 0.9233  L2D2 minus Qwen3.8-27B -0.0070
+Gemma-4-26B-A4B    22 directions   20860 pairs  pooled 0.9256  L2D2 minus Gemma-4-26B-A4B -0.0092
+note: Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded

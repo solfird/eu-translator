@@ -1,0 +1,73 @@
+system,set,direction,n,gate_pass,reference_gate_pass,note
+L2D2,C,en-bg,1820,0.9467032967032967,1.0,
+L2D2,C,en-cs,1794,0.8745819397993311,1.0,
+L2D2,C,en-da,1821,0.9028006589785832,1.0,
+L2D2,C,en-de,1811,0.9177250138045279,1.0,
+L2D2,C,en-el,1819,0.9224848818031886,1.0,
+L2D2,C,en-es,1719,0.9115764979639325,1.0,
+L2D2,C,en-et,1788,0.7779642058165548,1.0,
+L2D2,C,en-fi,1783,0.804823331463825,1.0,
+L2D2,C,en-fr,1755,0.9168091168091168,1.0,
+L2D2,C,en-ga,1969,0.915185373285932,1.0,
+L2D2,C,en-hr,1826,0.9687842278203724,1.0,
+L2D2,C,en-hu,1778,0.7795275590551181,1.0,
+L2D2,C,en-it,1777,0.9364096792346651,1.0,
+L2D2,C,en-lt,1791,0.8336125069793412,1.0,
+L2D2,C,en-lv,1500,0.7633333333333333,1.0,
+L2D2,C,en-mt,1966,0.9618514750762971,1.0,
+L2D2,C,en-nl,1803,0.922906267332224,1.0,
+L2D2,C,en-pl,1814,0.9244762954796031,1.0,
+L2D2,C,en-pt,1752,0.9440639269406392,1.0,
+L2D2,C,en-ro,1816,0.9168502202643172,1.0,
+L2D2,C,en-sk,1811,0.9149641082274986,1.0,
+L2D2,C,en-sl,1831,0.892408519934462,1.0,
+L2D2,C,en-sv,1635,0.8844036697247707,1.0,
+L2D2,C,POOLED,41179,0.8942664950581607,1.0,
+QW,C,en-bg,1820,0.971978021978022,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-cs,1794,0.9665551839464883,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-da,1821,0.9769357495881383,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-de,1811,0.9729431253451132,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-el,1819,0.9697636063771303,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-es,1719,0.9796393251890634,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-et,1788,0.9177852348993288,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-fi,1783,0.9405496354458778,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-fr,1755,0.9772079772079773,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-ga,1969,0.9497206703910615,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-hr,1826,0.9693318729463308,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-hu,1778,0.8948256467941508,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-it,1777,0.9561057962858751,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-lt,1791,0.8151870463428252,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-lv,1500,0.926,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-mt,1966,0.974059003051882,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-nl,1803,0.9772601220188575,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-pl,1814,0.9652701212789415,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-pt,1752,0.9703196347031964,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-ro,1816,0.9669603524229075,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-sk,1811,0.9663169519602429,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-sl,1831,0.8962315674494812,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,en-sv,1635,0.9743119266055046,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+QW,C,POOLED,41179,0.9512615653609849,1.0,"Qwen3.8-27B: release 2026-08-05, after the evaluation cutoff; exposure to May to July 2026 text cannot be excluded"
+GM,C,en-bg,1820,0.7532967032967033,1.0,
+GM,C,en-cs,1794,0.8032329988851727,1.0,
+GM,C,en-da,1821,0.6803953871499177,1.0,
+GM,C,en-de,1811,0.5996686913307565,1.0,
+GM,C,en-el,1819,0.7713029136888401,1.0,
+GM,C,en-es,1719,0.8289703315881326,1.0,
+GM,C,en-et,1788,0.7460850111856824,1.0,
+GM,C,en-fi,1783,0.770611329220415,1.0,
+GM,C,en-fr,1755,0.7139601139601139,1.0,
+GM,C,en-ga,1969,0.665312341289995,1.0,
+GM,C,en-hr,1826,0.6900328587075575,1.0,
+GM,C,en-hu,1778,0.735658042744657,1.0,
+GM,C,en-it,1777,0.8519977490151941,1.0,
+GM,C,en-lt,1791,0.6119486320491345,1.0,
+GM,C,en-lv,1500,0.6606666666666666,1.0,
+GM,C,en-mt,1966,0.7309257375381485,1.0,
+GM,C,en-nl,1803,0.7681641708264004,1.0,
+GM,C,en-pl,1814,0.681367144432194,1.0,
+GM,C,en-pt,1752,0.8127853881278538,1.0,
+GM,C,en-ro,1816,0.7455947136563876,1.0,
+GM,C,en-sk,1811,0.8089453340695748,1.0,
+GM,C,en-sl,1831,0.7793555434188968,1.0,
+GM,C,en-sv,1635,0.7363914373088685,1.0,
+GM,C,POOLED,41179,0.7367104592146483,1.0,

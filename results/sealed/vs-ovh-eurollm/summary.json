@@ -1,0 +1,140 @@
+{
+  "leave_out_sha256": "2b695188b2a90c7da29f9ee7c4fb97a9d5de5bae5480895a3b9b5f8cfa9d7649",
+  "rehearsal": false,
+  "resamples": 2000,
+  "seed": 20261123,
+  "sets": {
+    "B": {
+      "items": 4538,
+      "items_in_file": 4557,
+      "left_out": 19,
+      "paired": {
+        "A2": {
+          "comparator_mean": 74.04455079908634,
+          "difference": 0.1116077609206485,
+          "directions": 11,
+          "l2d2_mean": 74.15615856000699,
+          "lower": -0.053399470340420405,
+          "upper": 0.2635437040605575
+        },
+        "E9": {
+          "comparator_mean": 72.70699569937962,
+          "difference": -0.18980680441542574,
+          "directions": 23,
+          "l2d2_mean": 72.51718889496419,
+          "lower": -0.4584432279528901,
+          "upper": 0.027552930188421854
+        }
+      },
+      "systems": {
+        "A2": {
+          "copied": 530,
+          "cut": 93,
+          "directions": 11,
+          "empty": 2,
+          "failed": 0,
+          "lower": 73.50152072851812,
+          "pooled": 74.04455079908634,
+          "requests": 49918,
+          "rows_sha256": "1b1936ba0574a2acd6311f536865c9f19707ca9c0ea5a101e96df387fd2cf998",
+          "upper": 74.6053098375664
+        },
+        "E9": {
+          "copied": 914,
+          "cut": 64,
+          "directions": 23,
+          "empty": 0,
+          "failed": 0,
+          "lower": 72.15202835854768,
+          "pooled": 72.70699569937962,
+          "requests": 104374,
+          "rows_sha256": "2d6d832cd204a95742bff1ccb09187b7014516277385f13517ae68216c5c94f1",
+          "upper": 73.27728934359189
+        },
+        "L2D2": {
+          "copied": 718,
+          "cut": 133,
+          "directions": 23,
+          "empty": 0,
+          "failed": 0,
+          "lower": 71.9236670875669,
+          "pooled": 72.51718889496419,
+          "requests": 104374,
+          "rows_sha256": "6b6433ef28569dae7cbad219b7ccc33e1af6ac9b9df3a55d6ad98aa9375804ea",
+          "upper": 73.12251297069731
+        }
+      }
+    },
+    "C": {
+      "items": 2087,
+      "items_in_file": 2101,
+      "left_out": 14,
+      "paired": {
+        "A2": {
+          "comparator_mean": 75.05101144871045,
+          "difference": -0.20229607206371725,
+          "directions": 11,
+          "l2d2_mean": 74.84871537664674,
+          "lower": -0.5572877462073909,
+          "upper": 0.12024013392336343
+        },
+        "E9": {
+          "comparator_mean": 73.80849998626118,
+          "difference": -0.6274602607601878,
+          "directions": 23,
+          "l2d2_mean": 73.181039725501,
+          "lower": -0.9195032967420446,
+          "upper": -0.3130277235799529
+        }
+      },
+      "systems": {
+        "A2": {
+          "copied": 172,
+          "cut": 105,
+          "directions": 11,
+          "empty": 0,
+          "failed": 0,
+          "gate_pairs": 19464,
+          "gate_pass": 0.9289971228935471,
+          "gate_reference_pass": 1.0,
+          "lower": 74.33507126737439,
+          "pooled": 75.05101144871045,
+          "requests": 19464,
+          "rows_sha256": "d80fe2bd2f663bb4e0c8ca5cc31afb8e6321c19919ae0399ef13167491be2b68",
+          "upper": 75.73802922021136
+        },
+        "E9": {
+          "copied": 783,
+          "cut": 108,
+          "directions": 23,
+          "empty": 0,
+          "failed": 0,
+          "gate_pairs": 41179,
+          "gate_pass": 0.7926127395031448,
+          "gate_reference_pass": 1.0,
+          "lower": 73.06474106789298,
+          "pooled": 73.80849998626118,
+          "requests": 41179,
+          "rows_sha256": "b90772f183c407debfd961ddb257db46f57750086119ab577a940c659b5df8f3",
+          "upper": 74.59415154401195
+        },
+        "L2D2": {
+          "copied": 238,
+          "cut": 176,
+          "directions": 23,
+          "empty": 0,
+          "failed": 0,
+          "gate_pairs": 41179,
+          "gate_pass": 0.8942664950581607,
+          "gate_reference_pass": 1.0,
+          "lower": 72.47059948574062,
+          "pooled": 73.181039725501,
+          "requests": 41179,
+          "rows_sha256": "4622217629893c27466fd698b94d18504c266a480f4ffc5df224108df07445a3",
+          "upper": 73.90778352281339
+        }
+      }
+    }
+  },
+  "unit": "act"
+}

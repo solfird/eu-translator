@@ -1,0 +1,26 @@
+{
+  "sets": [
+    {
+      "lines": 4557,
+      "name": "B",
+      "path": "B.jsonl",
+      "selection_seed": 20261123,
+      "sha256": "d2b00046118fd0c7646bbbee9340e8fd1c8375044df527831bc645024ebcc5e8"
+    },
+    {
+      "lines": 2101,
+      "name": "C",
+      "path": "C.jsonl",
+      "selection_seed": 20261123,
+      "sha256": "9f3884df3393e9f201822de0eaa7b3b5b2a07d4f38573f68f5ea05f963cf5ca9"
+    },
+    {
+      "lines": 431,
+      "name": "E",
+      "path": "E.jsonl",
+      "selection_seed": 20261123,
+      "sha256": "d20b470b89353af7f1db53e40f95c6c970600e407517acd0c5862c16117e6a07"
+    }
+  ],
+  "version": 1
+}

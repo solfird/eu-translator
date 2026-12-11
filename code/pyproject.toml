@@ -1,0 +1,24 @@
+[project]
+name = "eu-translator-scoring"
+version = "1.0.0"
+description = "Scoring and statistics code of Solfird AI Technical Report 2026-06: chrF++ per direction, paired bootstrap, format gate"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = ["numpy>=2.0", "sacrebleu>=2.4"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]

@@ -1,0 +1,56 @@
+{
+  "leave_out_sha256": "2b695188b2a90c7da29f9ee7c4fb97a9d5de5bae5480895a3b9b5f8cfa9d7649",
+  "rehearsal": false,
+  "resamples": 2000,
+  "seed": 20261123,
+  "sets": {
+    "C": {
+      "items": 2087,
+      "items_in_file": 2101,
+      "left_out": 14,
+      "paired": {
+        "TP2B": {
+          "comparator_mean": 73.80692492099345,
+          "difference": 0.6162446727685165,
+          "directions": 13,
+          "l2d2_mean": 74.42316959376197,
+          "lower": 0.3428232746212874,
+          "upper": 0.9020905890794797
+        }
+      },
+      "systems": {
+        "L2D2": {
+          "copied": 238,
+          "cut": 176,
+          "directions": 23,
+          "empty": 0,
+          "failed": 0,
+          "gate_pairs": 41179,
+          "gate_pass": 0.8942664950581607,
+          "gate_reference_pass": 1.0,
+          "lower": 72.47059948574062,
+          "pooled": 73.181039725501,
+          "requests": 41179,
+          "rows_sha256": "4622217629893c27466fd698b94d18504c266a480f4ffc5df224108df07445a3",
+          "upper": 73.90778352281339
+        },
+        "TP2B": {
+          "copied": 177,
+          "cut": 40,
+          "directions": 13,
+          "empty": 0,
+          "failed": 0,
+          "gate_pairs": 23058,
+          "gate_pass": 0.8013270882123341,
+          "gate_reference_pass": 1.0,
+          "lower": 73.04004430599132,
+          "pooled": 73.80692492099345,
+          "requests": 23058,
+          "rows_sha256": "2451fb007656436e4bbf46d7486ac9f7285022c14e737f60f33a91675c7ad9f2",
+          "upper": 74.49638490201
+        }
+      }
+    }
+  },
+  "unit": "act"
+}

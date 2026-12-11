@@ -1,0 +1,34 @@
+{
+  "EuroLLM-9B": {
+    "active_params_b": 9.153,
+    "note": "Pretraining from scratch: dense 9.153B parameters (EuroLLM-9B technical report, arXiv 2506.04079, Section 2.2 and Table 1).",
+    "source": "https://arxiv.org/abs/2506.04079"
+  },
+  "NLLB-200-distilled-1.3B": {
+    "active_params_b": 1.3,
+    "note": "Dense encoder-decoder model; every parameter is active.",
+    "source": "https://huggingface.co/facebook/nllb-200-distilled-1.3B"
+  },
+  "Qwen3.8-27B": {
+    "active_params_b": 27.8,
+    "total_params_b": 27.8,
+    "note": "Dense; every parameter is active.",
+    "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
+  },
+  "Gemma-4-26B-A4B": {
+    "active_params_b": 3.8,
+    "total_params_b": 25.2,
+    "note": "Google's model card states 3.8B active and 25.2B total parameters, plus a vision encoder of about 550M; it does not say whether the 3.8B counts the embedding table.",
+    "source": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+  },
+  "EuroLLM-1.7B-Instruct": {
+    "active_params_b": 1.657,
+    "note": "Dense, every parameter active: 1.657B parameters (model card of utter-project/EuroLLM-1.7B-Instruct).",
+    "source": "https://huggingface.co/utter-project/EuroLLM-1.7B-Instruct"
+  },
+  "Tower-Plus-2B": {
+    "active_params_b": 2.614,
+    "note": "Dense, every parameter active: 2,614,341,888 parameters in the safetensors files of Unbabel/Tower-Plus-2B at revision 4d779ca939174189c0677d4a75642d36d6a33b66, the revision that was read.",
+    "source": "https://huggingface.co/Unbabel/Tower-Plus-2B"
+  }
+}

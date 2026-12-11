@@ -1,0 +1,253 @@
+table,row,column,value
+tab:summary,Final model,1,~1.5 of 6.8
+tab:summary,Final model,2,72.52
+tab:summary,Final model,4,0.9079
+tab:summary,EuroLLM-9B,1,9.2
+tab:summary,EuroLLM-9B,2,72.71
+tab:summary,EuroLLM-9B,3,"-0.19 [-0.46, +0.03]"
+tab:summary,EuroLLM-9B,4,0.9053
+tab:summary,EuroLLM-1.7B-Instruct,1,1.66
+tab:summary,EuroLLM-1.7B-Instruct,2,63.47
+tab:summary,EuroLLM-1.7B-Instruct,3,"+9.05 [+8.79, +9.30]"
+tab:summary,EuroLLM-1.7B-Instruct,4,0.8718
+tab:summary,NLLB-200-distilled-1.3B,1,1.3
+tab:summary,NLLB-200-distilled-1.3B,2,71.98
+tab:summary,NLLB-200-distilled-1.3B,3,"+0.54 [-0.01, +1.10]"
+tab:summary,NLLB-200-distilled-1.3B,4,0.8965
+tab:summary,OVH translation model,1,~1.5 of 6.8
+tab:summary,OVH translation model,2,74.04 (74.16)
+tab:summary,OVH translation model,3,"+0.11 [-0.05, +0.26]"
+tab:summary,OVH translation model,4,0.9045 (0.9060)
+tab:summary,Qwen3.8-27B,1,27.8
+tab:summary,Qwen3.8-27B,2,69.68
+tab:summary,Qwen3.8-27B,3,"+2.83 [+2.56, +3.06]"
+tab:summary,Qwen3.8-27B,4,0.9023
+tab:summary,Gemma-4-26B-A4B,1,3.8 of 25.2
+tab:summary,Gemma-4-26B-A4B,2,65.83
+tab:summary,Gemma-4-26B-A4B,3,"+6.69 [+6.36, +7.00]"
+tab:summary,Gemma-4-26B-A4B,4,0.8851
+tab:summary,Tower-Plus-2B,1,2.6
+tab:summary,Tower-Plus-2B,2,73.66 (73.69)
+tab:summary,Tower-Plus-2B,3,"+0.02 [-0.22, +0.22]"
+tab:summary,Tower-Plus-2B,4,0.9055 (0.9067)
+tab:sealed,"Final model, chrF++",1,~1.5 of 6.8
+tab:sealed,"Final model, chrF++",2,72.52
+tab:sealed,"Final model, chrF++",3,73.18
+tab:sealed,"Final model, chrF++",4,72.33
+tab:sealed,"Final model, chrF++",5,71.40
+tab:sealed,OVH translation model,1,~1.5 of 6.8
+tab:sealed,OVH translation model,2,+0.11
+tab:sealed,OVH translation model,3,-0.20
+tab:sealed,OVH translation model,4,+0.61
+tab:sealed,OVH translation model,5,+0.31
+tab:sealed,OVH translation model / interval,2,"[-0.05, +0.26]"
+tab:sealed,OVH translation model / interval,3,"[-0.56, +0.12]"
+tab:sealed,OVH translation model / interval,4,"[+0.22, +1.09]"
+tab:sealed,OVH translation model / interval,5,"[+0.12, +0.50]"
+tab:sealed,EuroLLM-9B,1,9.2
+tab:sealed,EuroLLM-9B,2,-0.19
+tab:sealed,EuroLLM-9B,3,-0.63
+tab:sealed,EuroLLM-9B,4,-1.23
+tab:sealed,EuroLLM-9B,5,-0.40
+tab:sealed,EuroLLM-9B / interval,2,"[-0.46, +0.03]"
+tab:sealed,EuroLLM-9B / interval,3,"[-0.92, -0.31]"
+tab:sealed,EuroLLM-9B / interval,4,"[-1.71, -0.65]"
+tab:sealed,EuroLLM-9B / interval,5,"[-0.57, -0.22]"
+tab:sealed,Qwen3.8-27B,1,27.8
+tab:sealed,Qwen3.8-27B,2,+2.83
+tab:sealed,Qwen3.8-27B,3,+0.73
+tab:sealed,Qwen3.8-27B,4,-1.29
+tab:sealed,Qwen3.8-27B,5,-0.84
+tab:sealed,Qwen3.8-27B / interval,2,"[+2.56, +3.06]"
+tab:sealed,Qwen3.8-27B / interval,3,"[+0.45, +1.01]"
+tab:sealed,Qwen3.8-27B / interval,4,"[-1.96, -0.64]"
+tab:sealed,Qwen3.8-27B / interval,5,"[-1.09, -0.59]"
+tab:sealed,Gemma-4-26B-A4B,1,3.8 of 25.2
+tab:sealed,Gemma-4-26B-A4B,2,+6.69
+tab:sealed,Gemma-4-26B-A4B,3,+8.77
+tab:sealed,Gemma-4-26B-A4B,4,-3.24
+tab:sealed,Gemma-4-26B-A4B,5,-1.82
+tab:sealed,Gemma-4-26B-A4B / interval,2,"[+6.36, +7.00]"
+tab:sealed,Gemma-4-26B-A4B / interval,3,"[+8.14, +9.41]"
+tab:sealed,Gemma-4-26B-A4B / interval,4,"[-3.99, -2.39]"
+tab:sealed,Gemma-4-26B-A4B / interval,5,"[-2.01, -1.64]"
+tab:sealed,NLLB-200-distilled-1.3B,1,1.3
+tab:sealed,NLLB-200-distilled-1.3B,2,+0.54
+tab:sealed,NLLB-200-distilled-1.3B / interval,2,"[-0.01, +1.10]"
+tab:sealed,EuroLLM-1.7B-Instruct,1,1.66
+tab:sealed,EuroLLM-1.7B-Instruct,2,+9.05
+tab:sealed,EuroLLM-1.7B-Instruct / interval,2,"[+8.79, +9.30]"
+tab:sealed,Tower-Plus-2B,1,2.6
+tab:sealed,EuroLLM-1.7B-Instruct,3,+17.60
+tab:sealed,EuroLLM-1.7B-Instruct / interval,3,"[+16.88, +18.30]"
+tab:sealed,EuroLLM-1.7B-Instruct,4,+4.51
+tab:sealed,EuroLLM-1.7B-Instruct / interval,4,"[+3.77, +5.02]"
+tab:sealed,EuroLLM-1.7B-Instruct,5,+6.24
+tab:sealed,EuroLLM-1.7B-Instruct / interval,5,"[+6.04, +6.45]"
+tab:sealed,NLLB-200-distilled-1.3B,4,+1.62
+tab:sealed,NLLB-200-distilled-1.3B / interval,4,"[+1.02, +2.21]"
+tab:sealed,NLLB-200-distilled-1.3B,5,+3.97
+tab:sealed,NLLB-200-distilled-1.3B / interval,5,"[+3.41, +4.53]"
+tab:sealed,Tower-Plus-2B,2,+0.02
+tab:sealed,Tower-Plus-2B / interval,2,"[-0.22, +0.22]"
+tab:sealed,Tower-Plus-2B,3,+0.62
+tab:sealed,Tower-Plus-2B / interval,3,"[+0.34, +0.90]"
+tab:sealed,Tower-Plus-2B,4,+0.51
+tab:sealed,Tower-Plus-2B / interval,4,"[+0.20, +0.81]"
+tab:sealed,Tower-Plus-2B,5,-0.18
+tab:sealed,Tower-Plus-2B / interval,5,"[-0.39, +0.02]"
+tab:comet,"Final model, pooled score",1,0.9079
+tab:comet,"Final model, pooled score",2,0.8996
+tab:comet,"Final model, pooled score",3,0.9093
+tab:comet,"Final model, pooled score",4,0.9128
+tab:comet,OVH translation model,1,+0.0015
+tab:comet,OVH translation model,2,+0.0013
+tab:comet,OVH translation model,3,+0.0021
+tab:comet,OVH translation model,4,+0.0051
+tab:comet,OVH translation model / interval,1,"[+0.0007, +0.0022]"
+tab:comet,OVH translation model / interval,2,"[-0.0005, +0.0028]"
+tab:comet,EuroLLM-9B,1,+0.0026
+tab:comet,EuroLLM-9B,2,-0.0025
+tab:comet,EuroLLM-9B,3,-0.0072
+tab:comet,EuroLLM-9B,4,-0.0036
+tab:comet,EuroLLM-9B / interval,1,"[+0.0017, +0.0034]"
+tab:comet,EuroLLM-9B / interval,2,"[-0.0036, -0.0011]"
+tab:comet,Qwen3.8-27B,1,+0.0055
+tab:comet,Qwen3.8-27B,2,-0.0024
+tab:comet,Qwen3.8-27B,3,-0.0084
+tab:comet,Qwen3.8-27B,4,-0.0041
+tab:comet,Qwen3.8-27B / interval,1,"[+0.0047, +0.0063]"
+tab:comet,Qwen3.8-27B / interval,2,"[-0.0037, -0.0010]"
+tab:comet,Gemma-4-26B-A4B,1,+0.0227
+tab:comet,Gemma-4-26B-A4B,2,+0.0616
+tab:comet,Gemma-4-26B-A4B,3,-0.0115
+tab:comet,Gemma-4-26B-A4B,4,0.0000
+tab:comet,Gemma-4-26B-A4B / interval,1,"[+0.0217, +0.0237]"
+tab:comet,Gemma-4-26B-A4B / interval,2,"[+0.0566, +0.0669]"
+tab:comet,EuroLLM-1.7B-Instruct,1,+0.0360
+tab:comet,EuroLLM-1.7B-Instruct / interval,1,"[+0.0348, +0.0373]"
+tab:comet,EuroLLM-1.7B-Instruct,2,+0.0813
+tab:comet,EuroLLM-1.7B-Instruct / interval,2,"[+0.0776, +0.0851]"
+tab:comet,EuroLLM-1.7B-Instruct,3,+0.0114
+tab:comet,EuroLLM-1.7B-Instruct / interval,3,"[+0.0093, +0.0132]"
+tab:comet,EuroLLM-1.7B-Instruct,4,+0.0190
+tab:comet,EuroLLM-1.7B-Instruct / interval,4,"[+0.0181, +0.0199]"
+tab:comet,NLLB-200-distilled-1.3B,1,+0.0114
+tab:comet,NLLB-200-distilled-1.3B / interval,1,"[+0.0098, +0.0130]"
+tab:comet,NLLB-200-distilled-1.3B,3,+0.0050
+tab:comet,NLLB-200-distilled-1.3B / interval,3,"[+0.0026, +0.0079]"
+tab:comet,NLLB-200-distilled-1.3B,4,+0.0089
+tab:comet,NLLB-200-distilled-1.3B / interval,4,"[+0.0074, +0.0103]"
+tab:comet,Tower-Plus-2B,1,+0.0013
+tab:comet,Tower-Plus-2B / interval,1,"[+0.0006, +0.0019]"
+tab:comet,Tower-Plus-2B,2,+0.0100
+tab:comet,Tower-Plus-2B / interval,2,"[+0.0083, +0.0117]"
+tab:comet,Tower-Plus-2B,3,+0.0010
+tab:comet,Tower-Plus-2B / interval,3,"[-0.0008, +0.0029]"
+tab:comet,Tower-Plus-2B,4,-0.0019
+tab:comet,Tower-Plus-2B / interval,4,"[-0.0026, -0.0012]"
+tab:comet,EuroLLM-9B / interval,3,"[-0.0095, -0.0051]"
+tab:comet,EuroLLM-9B / interval,4,"[-0.0044, -0.0029]"
+tab:layout,Final model,1,89.4 percent
+tab:layout,Qwen3.8-27B,1,95.1 percent
+tab:layout,OVH translation model,1,92.9 percent
+tab:layout,EuroLLM-9B,1,79.3 percent
+tab:layout,Gemma-4-26B-A4B,1,73.7 percent
+tab:layout,EuroLLM-1.7B-Instruct,1,38.6 percent
+tab:layout,Tower-Plus-2B,1,80.1 percent
+tab:mtga,Final model,2,71.17
+tab:mtga,Final model,4,67.93
+tab:mtga,EuroLLM-9B,2,77.80
+tab:mtga,EuroLLM-9B,4,66.22
+tab:mtga,Qwen3.8-27B,2,73.91
+tab:mtga,Qwen3.8-27B,4,55.22
+tab:mtga,Gemma-4-26B-A4B,2,61.07
+tab:mtga,Gemma-4-26B-A4B,4,44.77
+tab:mtga,NLLB-200-distilled-1.3B,2,77.30
+tab:mtga,NLLB-200-distilled-1.3B,4,66.87
+tab:mtga,EuroLLM-1.7B-Instruct,2,63.85
+tab:mtga,EuroLLM-1.7B-Instruct,4,49.87
+tab:spend,"Data generation: teacher translations, synthetic training rows, preference pairs",1,78.10
+tab:spend,"Training: every training run on rented GPUs, rehearsals and stopped runs included",1,256.13
+tab:spend,"Evaluation: scoring and COMET-22 runs, comparator runs, the model-written test set, sealed reads",1,139.08
+tab:spend,Judges: judge-model calls,1,19.82
+tab:spend,Total on the ledgers,1,493.13
+tab:spend,Total with the reviews of the protocol and drafts by outside models,1,under 500
+tab:checks,Final model,1,"104,374"
+tab:checks,Final model,2,0
+tab:checks,Final model,3,133
+tab:checks,Final model,4,718
+tab:checks,Final model,5,0.40 percent
+tab:checks,OVH translation model,1,"49,918"
+tab:checks,OVH translation model,2,2
+tab:checks,OVH translation model,3,93
+tab:checks,OVH translation model,4,530
+tab:checks,EuroLLM-9B,1,"104,374"
+tab:checks,EuroLLM-9B,2,0
+tab:checks,EuroLLM-9B,3,64
+tab:checks,EuroLLM-9B,4,914
+tab:checks,EuroLLM-1.7B-Instruct,1,"104,374"
+tab:checks,EuroLLM-1.7B-Instruct,2,0
+tab:checks,EuroLLM-1.7B-Instruct,3,"1,416"
+tab:checks,EuroLLM-1.7B-Instruct,4,891
+tab:checks,Qwen3.8-27B,1,"104,374"
+tab:checks,Qwen3.8-27B,2,0
+tab:checks,Qwen3.8-27B,3,14
+tab:checks,Qwen3.8-27B,4,593
+tab:checks,Qwen3.8-27B,5,0.43 percent
+tab:checks,Gemma-4-26B-A4B,1,"104,374"
+tab:checks,Gemma-4-26B-A4B,2,0
+tab:checks,Gemma-4-26B-A4B,3,248
+tab:checks,Gemma-4-26B-A4B,4,"1,443"
+tab:checks,Gemma-4-26B-A4B,5,0.76 percent
+tab:checks,NLLB-200-distilled-1.3B,1,"104,374"
+tab:checks,NLLB-200-distilled-1.3B,2,0
+tab:checks,NLLB-200-distilled-1.3B,3,201
+tab:checks,NLLB-200-distilled-1.3B,4,433
+tab:checks,Tower-Plus-2B,1,"58,994"
+tab:checks,Tower-Plus-2B,2,0
+tab:checks,Tower-Plus-2B,3,29
+tab:checks,Tower-Plus-2B,4,342
+tab:checks,NLLB-200-distilled-1.3B,5,0.52 percent
+tab:checks,OVH translation model,5,0.52 percent
+tab:checks,EuroLLM-1.7B-Instruct,5,0.76 percent
+tab:checks,EuroLLM-9B,5,0.53 percent
+tab:checks,Tower-Plus-2B,5,0.41 percent
+text:params,"active per token without embedding and output layers, billions",1,1.0
+text:nllb,languages ahead / behind / level,1,11 / 7 / 5
+text:nllb,"Maltese, NLLB lead",1,6.14
+text:nllb,"without Croatian, final / NLLB",1,72.50 / 72.47
+text:nllb,lead on Tatoeba sentences,1,1.62 (1.02 to 2.21)
+text:nllb,lead on model-written sentences,1,3.97 (3.41 to 4.53)
+fig:stop,"second attempt, DPO",1,"0:12, 100:20, 200:47"
+fig:stop,"second attempt, DPO, closing-token probability",1,0.841 to 0.977
+fig:stop,third attempt,1,"0:12, 50:13, 100:15, 150:16, 200:16, 250:17, 300:17, 350:17, 400:17, 450:17, 500:17, 550:17, 600:17"
+fig:stop,"third attempt, closing-token probability",1,0.972 to 0.977
+text:sets,"legal text: acts, passages",1,"314, 4,557"
+text:sets,"formatted: acts with items, blocks",1,"335, 2,101"
+text:sets,"left-out passages, legal sets",1,35
+text:sets,"left-out lines, model-written set",1,2
+text:sets,Tatoeba pairs by language (into English),1,"de 2,060, es 484, fr 3,254, it 311, nl 457"
+text:sets,"Tatoeba pairs, total",1,"6,566"
+card:headline,"final model, legal text, chrF++ (95% interval)",1,"72.52 [71.92, 73.12]"
+text:eurollm-1.7b,"final model minus EuroLLM-1.7B-Instruct, legal text",1,9.05 (8.79 to 9.30)
+text:eurollm-1.7b,languages where the final model is ahead,1,23 of 23
+text:eurollm-1.7b,"cut at the token cap, legal text",1,"1,416 of 104,374, 1.4 percent, against 133"
+text:eurollm-1.7b,lead on formatted documents,1,17.60 (16.88 to 18.30)
+text:eurollm-1.7b,lead on Tatoeba sentences,1,4.51 (3.77 to 5.02)
+text:eurollm-1.7b,lead on model-written sentences,1,6.24 (6.04 to 6.45)
+text:checks,"largest cut share on legal text, every system but EuroLLM-1.7B-Instruct",1,0.24 percent
+text:tower,"legal text, final / Tower-Plus-2B, its 13 languages",1,73.69 / 73.66
+text:tower,legal text,1,+0.02 (-0.22 to +0.22)
+text:tower,formatted documents,1,0.62 (0.34 to 0.90)
+text:tower,Tatoeba sentences,1,0.51 (0.20 to 0.81)
+text:tower,model-written sentences,1,-0.18 (-0.39 to +0.02)
+text:tower,"model-written sentences into English, Tower-Plus-2B lead",1,0.88 (0.57 to 1.24)
+text:tower,COMET-22 lead on legal text,1,0.0013 (0.0006 to 0.0019)
+text:tower,COMET-22 lead on formatted documents,1,0.0100 (0.0083 to 0.0117)
+text:tower,"COMET-22, model-written sentences, Tower-Plus-2B lead",1,0.0019 (0.0012 to 0.0026)
+text:comet,COMET-22 points the same way as the shaded chrF++ differences,1,20 of 21
+text:abstract,"level on legal text, chrF++",1,NLLB-200-distilled-1.3B; OVH translation model; Tower-Plus-2B; EuroLLM-9B
+text:abstract,"ahead on legal text, chrF++",1,EuroLLM-1.7B-Instruct; Gemma-4-26B-A4B; Qwen3.8-27B
+text:abstract,"behind on legal text, chrF++",1,none
+text:abstract,"legal text, COMET-22 interval above zero",1,7 of 7 systems
